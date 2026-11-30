@@ -1006,5 +1006,47 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Nov 25 to 27): ZoomInfo 93 to 89; Rox 39 to 41; Clay 61 to 62; Gong 81 to 82. No Black Friday offers on any tracked vendor's pricing page.",
   "source": "https://boards.greenhouse.io/zoominfo"
+ },
+ {
+  "date": "2026-11-30",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "GTM.AI public self-serve price list (tracked from Nov 30): 1,000 data + 1,000 AI credits free; top-ups from $20, no seat fees; data credits $0.45 (100) to $0.25 (100,000) per record; AI credits $0.05 flat; self-serve capped at 5 requests a second across 5 apps; \"70% off your first data credit purchase ... for a limited time\" (launch promo, the only discount seen on a tracked vendor page over Black Friday/Cyber Monday). Paid for once back on 6/8 homepage and 6/8 pricing loads (3/8 and 4/8 on Nov 27).",
+  "source": "https://gtm.ai/pricing"
+ },
+ {
+  "date": "2026-11-30",
+  "competitor": "usergems",
+  "type": "site",
+  "summary": "CEO post (Nov 30) pitches a \"Live Identity Graph\" of accounts, contacts and signals that \"updates continuously ... checks who has left, who has been promoted\", queried by agents via the UserGems MCP and API. Scoring renamed \"Scoring & Buying Stages\"; homepage FAQ dropped the money-back guarantee sentence (pricing meta description still mentions it).",
+  "source": "https://www.usergems.com/blog/ai-only-as-good-as-gtm-graph"
+ },
+ {
+  "date": "2026-11-30",
+  "competitor": "salesforce",
+  "type": "launch",
+  "summary": "AWS re:Invent (Nov 30): Salesforce plugin for AWS Quick in beta (\"powered by AIforce\"; seller skills for call summaries, finding opportunities, updating deals within Salesforce permissions); Tableau and Informatica plugins GA; Informatica MCPs GA in Bedrock AgentCore and AWS Agent Registry. Coworker scheduled tasks and Daily Digest still \"Expected in December 2026\"; Coworker included in Starter and Pro Suite (blog Nov 23).",
+  "source": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+ },
+ {
+  "date": "2026-11-30",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change follow-through: Download your data help page still says Dec 20, 2026; the separate Export connections help article has no Dec 20 note yet. X posts continued at low reach (top ~1,000 impressions Nov 28-30), some still citing Dec 1. No public reaction from tracked vendors.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-11-30",
+  "competitor": "lusha",
+  "type": "pricing",
+  "summary": "No Black November or Cyber Monday banner on Lusha pricing (standard \"Pay yearly (20% off)\"); a ZoomInfo blog claims \"up to 35% off\" yearly during a Black November offer, not confirmed on Lusha's page. No Cyber Monday offers on any tracked vendor pricing page.",
+  "source": "https://www.lusha.com/pricing/"
+ },
+ {
+  "date": "2026-11-30",
+  "competitor": "gong",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Nov 27 to 30): Gong 82 to 78; ZoomInfo 89 to 88; Salesloft 24 to 23; Clay 62 to 63; others unchanged.",
+  "source": "https://boards.greenhouse.io/gongio"
  }
 ]
