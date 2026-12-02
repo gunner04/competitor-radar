@@ -1048,5 +1048,68 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Nov 27 to 30): Gong 82 to 78; ZoomInfo 89 to 88; Salesloft 24 to 23; Clay 62 to 63; others unchanged.",
   "source": "https://boards.greenhouse.io/gongio"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "zoominfo",
+  "type": "launch",
+  "summary": "GTM One generally available (Dec 1) and new pricing (Dec 2): no per-seat licenses, unlimited users and every capability in every package (Chorus, WebSights, intent, ad audiences to LinkedIn and Meta, champion job changes). Teams packages from $3K a year; Enterprise adds SCIM, Data Passport and a higher API rate limit. Two credit types (ZoomInfo credits for data, Workflow credits for agent work), credit package or unmetered (fair use). Records paid for once, shared across the company, free to update for 12 months. \"Paid for once\" on 8/8 homepage and 8/8 pricing loads. CFO at UBS (Nov 30): migration Q4 to Q1 about six months before renewal; API/MCP consumption more than doubled in Q3.",
+  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-gtm-one-flexible-pricing"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "salesloft",
+  "type": "pricing",
+  "summary": "Pricing & Packaging page replaces the talk-to-sales page: three packages (Sales execution, Revenue predictability, Connected revenue; FAQ: Engage IQ, Forecast IQ, Revenue System), no dollar figures. Per user, \"not credits or usage\"; \"30-40% less than comparable platforms\"; every package includes conversation intelligence, CRM Sync, Analytics and MCP Read; agents are per-seat add-ons.",
+  "source": "https://www.salesloft.com/pricing"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "lusha",
+  "type": "site",
+  "summary": "B2B Data Decay Report 2026 (Dec 2): 12.17% of US VP and C-suite sales leaders changed employer in 12 months (18,976 of 155,900); 24.67% over 24 months, 33.85% over 36. Counts only detected employer changes, so \"every rate is a floor.\" Says the widely quoted 22.5%, 30% and 70% decay figures have no traceable method.",
+  "source": "https://www.lusha.com/blog/b2b-data-decay-report-2026/"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "clay",
+  "type": "launch",
+  "summary": "Workflows generally available (Dec 2): search trigger up to 5M people or companies, waterfalls, Bombora intent, credit limits and budgets, version history. Week-of-Nov-23 roundup: Agent Spend Controls (one budget and credit limit per user across Global Agent, MCP, API and CLI), Workflow Functions, Add Person to Sequence.",
+  "source": "https://www.clay.com/blog/workflows-generally-available"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "gong",
+  "type": "ai",
+  "summary": "Gong MCP client lets Gong Assistant and Custom Agents act in other tools (Vidyard, Canva, Accord, Trumpet and others in the Gong Collective); previously agents could act only inside Gong. Gong Labs Playback 2026 covers 20.6M conversations.",
+  "source": "https://www.gong.io/blog/gong-collective-integrations-dec-2026"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "usergems",
+  "type": "site",
+  "summary": "Homepage hero now \"Every in-market buyer. Every channel. Prove it worked.\"; pricing page dropped three money-back-guarantee lines (one \"Results guaranteed\" line remains); listed address moved from San Francisco to Miami.",
+  "source": "https://www.usergems.com/"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "salesforce",
+  "type": "changelog",
+  "summary": "Agentforce Coworker scheduled tasks and Daily Digest still \"Expected in December 2026\". Missionforce Foundry for government launched Dec 1. Q3 FY27 earnings Dec 2, 2 PM PT.",
+  "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Download your data still says Dec 20, 2026; Export connections help article still unchanged. No tracked vendor reaction. A few low-reach X posts (under 100 impressions) said Sales Navigator \"hasn't kept up.\"",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-02",
+  "competitor": "clay",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Nov 30 to Dec 2): Clay 63 to 66; ZoomInfo 88 to 91; Salesloft 23 to 20; Gong 78 to 77; Actively 18 to 19; others unchanged.",
+  "source": "https://jobs.ashbyhq.com/claylabs"
  }
 ]
