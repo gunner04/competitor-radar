@@ -1111,5 +1111,68 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Nov 30 to Dec 2): Clay 63 to 66; ZoomInfo 88 to 91; Salesloft 23 to 20; Gong 78 to 77; Actively 18 to 19; others unchanged.",
   "source": "https://jobs.ashbyhq.com/claylabs"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "zoominfo",
+  "type": "launch",
+  "summary": "GTM Context Graph release (Dec 3): \"the live map of every account, the people in it and the history between them\"; resolves CRM, call, email and third-party records; \"self-healing\" with job changes verified by multiple sources and human researchers; automatically tags CRM contacts who switched jobs and finds people present in conversations but absent from the CRM. ZoomInfo says Demo a Day averages about 800 registrations a day.",
+  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-gtm-context-graph-stays-current"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "zoominfo",
+  "type": "api",
+  "summary": "GTM One Agent Teams can be called through a REST API and the MCP server (agent team entry points); credits can be bought in a Web Store inside Billing (Dec 3). Paid for once and Teams from $3K on 8 of 8 pricing loads; GTM One credit dollar rates still unpublished.",
+  "source": "https://gtm.ai/docs/gtm-one/agent-teams/choose-where-an-agent-team-can-be-called-from"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "salesforce",
+  "type": "pricing",
+  "summary": "Agent access pricing (Dec 2): personal agents included with seats, pooled monthly allowance of 200 (Starter/Pro Suite), 500 (Enterprise/Unlimited), 5,000 (Core/Advanced) or 12,500 (Max/Agentforce 1) actions per user; enterprise agents metered from the first action at $0.01 (Standard) or $0.10 (Advanced) in Flex Credits; mandatory agent registration. Registration GA Dec 8, enterprise and partner agents targeted February; no metering before 30 days' notice.",
+  "source": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "salesforce",
+  "type": "ai",
+  "summary": "ChatGPTforce with OpenAI (Dec 2): enhanced Salesforce in ChatGPT plugin on the new MCP server, voice, OpenAI dots proactive agents. Agent Identity (GA Dec 8) and Agent Memory knowledge graph (GA) on Dec 3. Q3 FY27: revenue $11.6B (+13%), weekly MCP calls more than 6x Q/Q, no Agentforce ARR figure disclosed. Coworker scheduled tasks still \"Expected in December 2026\".",
+  "source": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "hubspot",
+  "type": "api",
+  "summary": "MCP server expansion (Dec 3): dynamic segments and lists, brand context, social publishing, data-model tools, contact imports, property history, read-only Sensitive Data, natural-language search across calls, emails, notes and files. ChatGPT Ads integration with closed-deal attribution and an unpriced AI Growth Bundle (Dec 4, per secondary reports).",
+  "source": "https://www.weekcrm.com/news/2026-12-04-hubspot-adds-chatgpt-ads-integration-and-expands-chatgpt-con"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "rox",
+  "type": "site",
+  "summary": "Revenue Bench (Dec 3, with Snorkel AI): 49 models on 36 sales tasks; top models average about 85-91% on steps but fully complete only about 30% of tasks, close to zero on RevOps and SDR work. Launches Rox Research.",
+  "source": "https://www.prnewswire.com/news-releases/leading-ai-agents-fully-complete-fewer-than-a-third-of-sales-tasks-new-rox-revenue-agent-benchmark-finds-302957291.html"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Download your data article updated (Dec 3-4), still Dec 20, 2026, now says privacy settings govern email inclusion until then; Export connections article still unchanged (\"2 years ago\"). 16 days to go.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a1339364"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "lusha",
+  "type": "api",
+  "summary": "API v2.23.0 (Dec 1): keyContacts on company enrichment.",
+  "source": "https://docs.lusha.com/changelog/overview"
+ },
+ {
+  "date": "2026-12-04",
+  "competitor": "clay",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 2 to Dec 4): Clay 66 to 62; ZoomInfo 91 to 92; Gong 77 to 76; Salesloft 20 to 19; others unchanged.",
+  "source": "https://jobs.ashbyhq.com/claylabs"
  }
 ]
