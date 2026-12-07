@@ -1174,5 +1174,47 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 2 to Dec 4): Clay 66 to 62; ZoomInfo 91 to 92; Gong 77 to 76; Salesloft 20 to 19; others unchanged.",
   "source": "https://jobs.ashbyhq.com/claylabs"
+ },
+ {
+  "date": "2026-12-07",
+  "competitor": "hubspot",
+  "type": "pricing",
+  "summary": "Inbound Agent public beta (Dec 1), now listed as \"Inbound Agent BETA\" on the Sales Hub pricing table (Starter and above, all hubs): qualifies website visitors with CRM context and books meetings; outcome-priced at 1,000 HubSpot Credits per qualified lead, 100 per partially qualified, disqualified free; 14-day free access. A Dec 7 analysis of HubSpot's credit supplement says other agent rates are flat with no volume tier.",
+  "source": "https://community.hubspot.com/t/inbound-agent-is-now-in-public-beta/166309"
+ },
+ {
+  "date": "2026-12-07",
+  "competitor": "salesforce",
+  "type": "api",
+  "summary": "Headless Toolkit help article (Dec 3): standard system integrations and non-agent API calls remain unchanged; every API request by a registered third-party agent (direct or MCP) is a metered Agent Action, billed to the customer's org, not to ISVs; Salesforce MCP Server use requires registration regardless of contract date; GA MCP servers released before Dec 2026 retire Dec 2027; orgs need a Flex Credit SKU (Foundations $0). Registration GA Dec 8.",
+  "source": "https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1"
+ },
+ {
+  "date": "2026-12-07",
+  "competitor": "monaco",
+  "type": "site",
+  "summary": "Blog ranking \"Best Account-Based Prospecting Tools\" (Dec 7): Monaco, Clay, Apollo, ZoomInfo, HubSpot, Salesforce; LinkedIn and Sales Navigator not included. Monaco's signals include common investors, job postings, tech stack and website visitors.",
+  "source": "https://www.monaco.com/blog/best-account-based-prospecting-tools"
+ },
+ {
+  "date": "2026-12-07",
+  "competitor": "outreach",
+  "type": "launch",
+  "summary": "Outreach now live on the ServiceNow Store: sequence prospects and complete email and call tasks inside ServiceNow CRM with synced data (Dec 7, per a LinkedIn announcement reported by WeekCRM).",
+  "source": "https://www.weekcrm.com/news/2026-12-07-outreach-launches-on-the-servicenow-store"
+ },
+ {
+  "date": "2026-12-07",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note) while Download your data states Dec 20, 2026. 13 days to go.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-07",
+  "competitor": "clay",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 4 to Dec 7): Clay 62 to 61; ZoomInfo 92 to 91; Gong 76 to 77; Salesloft 19 to 18; others unchanged.",
+  "source": "https://jobs.ashbyhq.com/claylabs"
  }
 ]
