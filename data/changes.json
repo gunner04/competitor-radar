@@ -1216,5 +1216,103 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 4 to Dec 7): Clay 62 to 61; ZoomInfo 92 to 91; Gong 76 to 77; Salesloft 19 to 18; others unchanged.",
   "source": "https://jobs.ashbyhq.com/claylabs"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "salesforce",
+  "type": "launch",
+  "summary": "Geminiforce with Google Cloud (Dec 9): Salesforce in Gemini plugin (beta) lets sellers create customer briefs, pitch decks and follow-ups from live Salesforce data in Google Workspace, with prebuilt sales skills; every Salesforce update approved before saving. Slack in Gemini today, Gemini in Slack coming soon, Tableau in Gemini available. KPMG design partner (20+ use cases incl. relationship intelligence).",
+  "source": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "zoominfo",
+  "type": "launch",
+  "summary": "Plugin for Google Cloud's Gemini agent via GTM.ai (Dec 9): interactive ZoomInfo views inside Gemini; seven workflows incl. daily meeting/account-signal brief, ICP list builder and Scoops/intent view; per-user ZoomInfo sign-in; available to mutual customers.",
+  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-launches-plugin-for-gemini-agent"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "clay",
+  "type": "pricing",
+  "summary": "New Flex plan (Dec 8): $50/mo billed monthly, 500 data credits + 3,000 actions, all marketplace providers, Claygent and global agent, Sequencer up to 1,000 leads/mo, Workflows, CLI/API/MCP; top-ups at a 30% premium. Pricing page rebuilt (Individuals & Small Teams / Growth Stage & Enterprises); Launch adds unlimited search and job-change/intent signals; Growth adds website de-anonymization.",
+  "source": "https://www.clay.com/blog/introducing-flex"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "Wells Fargo TMT Summit (Dec 8): ACV mix moving from about two-thirds seats toward 50/50 seat vs non-seat; pricing spans seat plans, fixed non-seat and pre-committed consumption; GTM One incentives incl. unlimited seats; new-surface credit consumption up 100%+ Q/Q in Q3; upmarket 77% of business. \"Paid for once\" 8/8 loads; credit rates unpublished.",
+  "source": "https://quartr.com/events/zoominfo-technologies-inc-zi-10th-annual-wells-fargo-tmt-summit_3ezQ9G9M"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "outreach",
+  "type": "launch",
+  "summary": "AI ARR up 545% Y/Y in Q3 (51% Q/Q); monthly MCP credit usage up 22x Aug to Nov; 60+ MCP tools and 26 connectors; MCP server in Claude, ChatGPT, Codex, Bedrock, Copilot, Gemini and Agentforce (Dec 9).",
+  "source": "https://www.outreach.ai/company/newsroom/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "salesloft",
+  "type": "api",
+  "summary": "Enhanced ChatGPT plugin (Dec 8): deal, buying-group and conversation side panel in ChatGPT (Business/Enterprise + entitlement); MCP write-back (create cadences, add contacts) targeted for December early access.",
+  "source": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "salesforce",
+  "type": "api",
+  "summary": "Agent registration, Headless Toolkit app and Salesforce MCP Server GA in Dec 8 release notes; metering after 30 days' notice. Hunter \"Now in pilot. Beta coming Q1 2027\" (X, Dec 9). AI Skills in Coworker GA (Dec 8); scheduled tasks not yet shipped.",
+  "source": "https://help.salesforce.com/s/articleView?id=release-notes.rn_salesforce_hosted_mcp.htm&language=en&release=264&type=5"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "hubspot",
+  "type": "api",
+  "summary": "\"12 Days of HubSpot Headless\" (from Dec 7): Day 3 (Dec 9) lets admins configure HubSpot (custom properties, objects, pipelines) via the MCP connector from Claude or ChatGPT; Refounding Day 26 on MCP tools at scale.",
+  "source": "https://x.com/dharmesh/status/2130701862437351605"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "actively",
+  "type": "site",
+  "summary": "SalesBench (Dec 8): 275 sales tasks, 28 models; no model above 56% vs expert sellers, newer models often worse, models score 4% at identifying what a stakeholder stands to gain or lose.",
+  "source": "https://www.actively.ai/blog/salesbench-newer-ai-models-worse-at-sales"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "monaco",
+  "type": "pricing",
+  "summary": "Pricing explainer (Dec 7): $10,000 upfront for 1,000,000 credits, then usage-based, no seat or platform fees, compared against per-seat HubSpot/Salesforce. Lead-scoring tools ranking (Monaco, HubSpot, Salesforce, Clay, ZoomInfo) without LinkedIn.",
+  "source": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "lusha",
+  "type": "pricing",
+  "summary": "Plan table adds Website Visitors (Pro and up) and Waterfall enrichment (Starter and up); API v2.25.0 (Dec 9) adds suggested ICPs in the Lusha MCP.",
+  "source": "https://www.lusha.com/pricing/"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "usergems",
+  "type": "pricing",
+  "summary": "Pricing page drops the last \"Results guaranteed -- Money back\" line.",
+  "source": "https://www.usergems.com/pricing"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 11 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-09",
+  "competitor": "cognism",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 7 to Dec 9): Cognism 14 to 8; ZoomInfo 91 to 85; Gong 77 to 76; Actively 19 to 18; Monaco 18 to 19; others unchanged.",
+  "source": "https://boards-api.greenhouse.io/v1/boards/cognism/jobs"
  }
 ]
