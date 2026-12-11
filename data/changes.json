@@ -1314,5 +1314,68 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 7 to Dec 9): Cognism 14 to 8; ZoomInfo 91 to 85; Gong 77 to 76; Actively 19 to 18; Monaco 18 to 19; others unchanged.",
   "source": "https://boards-api.greenhouse.io/v1/boards/cognism/jobs"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "GTM.ai pricing rebuilt: new Teams plan \"Starting at $3K per year\" (sales-led) with unlimited users, every capability, Chorus, mobile numbers, pay once per record for 12 months; pay as you go now capped at 10 users; credits renamed ZoomInfo/Workflow; published per-credit rates ($0.38 data, $0.05 AI) removed; new FAQ vs Clay (\"one credit pool, no seats\").",
+  "source": "https://gtm.ai/pricing"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "zoominfo",
+  "type": "launch",
+  "summary": "Acquired Lavender (Dec 10), AI email coach/agent built on 2B+ emails; not a separate SKU, folded into GTM Context Graph, GTM One and GTM.ai; terms undisclosed; third AI deal since September.",
+  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-lavender"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "zoominfo",
+  "type": "ai",
+  "summary": "Barclays (Dec 10): GTM One GA, Q4 new business leads with it; won't force customers off seats, over-seated customers can move to consumption credits; MCP/API consumption +100% Q/Q mostly on existing entitlements, monetized at renewal in 6-9 months; aims to be \"the context and data plugin for wherever that work gets done\".",
+  "source": "https://www.investing.com/news/transcripts/zoominfo-at-barclays-tech-conference-gtm-one-takes-center-stage-93CH-5080202"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "seamless",
+  "type": "site",
+  "summary": "Homepage relaunched: \"The World's Best Go-To-Market Data\", \"NEW Seamless MCP server\", \"1.4B+ verified emails and 448M+ phone numbers, researched live, for your GTM team and agents\" (was 1.8B+/414M+); Claude and ChatGPT apps in menu. X (Dec 11): reverse lookup from a LinkedIn URL.",
+  "source": "https://seamless.ai/"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "hubspot",
+  "type": "api",
+  "summary": "12 Days of HubSpot Headless: Day 4 (Dec 10) native HubSpot reports built inside Claude; Day 5 (Dec 11) data cleanup in Claude written back to HubSpot.",
+  "source": "https://x.com/dharmesh/status/2131126666768310706"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "monaco",
+  "type": "site",
+  "summary": "Homepage repositioned from \"The first revenue engine for startups\" to \"The AI revenue platform\": \"AI makes legacy CRM obsolete. Monaco is what replaces it.\"",
+  "source": "https://www.monaco.com"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "apollo",
+  "type": "site",
+  "summary": "Awards release (Dec 10): 5M+ users (doubled Y/Y), 600K companies; Ramp Dec data: fastest-growing sales data provider, top choice for first-time buyers.",
+  "source": "https://www.prnewswire.com/news-releases/apollo-named-to-incs-best-in-business-and-ranks-in-top-100-of-deloitte-technology-fast-500-302962684.html"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 9 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-11",
+  "competitor": "gong",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 9 to Dec 11): Clay 61 to 58; Gong 76 to 69; Cognism 8 to 6; Salesloft 18 to 17; ZoomInfo 85 to 86; others unchanged.",
+  "source": "https://boards-api.greenhouse.io/v1/boards/gongio/jobs"
  }
 ]
