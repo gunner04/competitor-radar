@@ -1377,5 +1377,54 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 9 to Dec 11): Clay 61 to 58; Gong 76 to 69; Cognism 8 to 6; Salesloft 18 to 17; ZoomInfo 85 to 86; others unchanged.",
   "source": "https://boards-api.greenhouse.io/v1/boards/gongio/jobs"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "hubspot",
+  "type": "api",
+  "summary": "12 Days of HubSpot Headless Days 6-8: audit logs readable via MCP from Claude/ChatGPT (Dec 12); campaigns built, launched and tracked from Claude, with engaged-but-unbooked contacts queued for sales follow-up (Dec 13); marketing emails created from a prompt (Dec 14). No new pricing.",
+  "source": "https://x.com/dharmesh/status/2132153909795774800"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "salesforce",
+  "type": "ai",
+  "summary": "Salesforce in Claude: help pages say the beta is \"no longer taking new customers while we prepare for general availability\"; no GA announcement on the Dec 14 target; requires Enterprise+ and a direct Anthropic subscription; Trailblazer session Dec 15 10 AM ET.",
+  "source": "https://help.salesforce.com/s/articleView?id=platform.set_up_salesforce_in_claude.htm&language=en&type=5"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "lusha",
+  "type": "site",
+  "summary": "Homepage hero now \"Accurate data and signals, enriched with your business context, wherever your team and agents work.\" API/MCP v2.26.0 (Dec 11) adds open-jobs filters (department, seniority, location, total) to company prospecting.",
+  "source": "https://www.lusha.com/"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "monaco",
+  "type": "site",
+  "summary": "Blog (Dec 12): agents read HubSpot or Salesforce via read-only key and propose a full migration plan in under an hour; data loads in under an hour after approval.",
+  "source": "https://www.monaco.com/blog/replacing-your-crm"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "zoominfo",
+  "type": "site",
+  "summary": "X (Dec 14): \"Written ZoomInfo off as the grandad of GTM? Come see GTM One live\" - weekday demos to Dec 18, Henry Schuck at the final session.",
+  "source": "https://x.com/ZoomInfo/status/2132473700213489846"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 6 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-14",
+  "competitor": "zoominfo",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 11 to Dec 14): ZoomInfo 86 to 82; Clay 58 to 57; Actively 18 to 19; Cognism 6 to 7; Salesloft 17 to 18; others unchanged.",
+  "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
  }
 ]
