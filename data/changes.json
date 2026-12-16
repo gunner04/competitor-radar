@@ -1426,5 +1426,68 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 11 to Dec 14): ZoomInfo 86 to 82; Clay 58 to 57; Actively 18 to 19; Cognism 6 to 7; Salesloft 17 to 18; others unchanged.",
   "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "salesforce",
+  "type": "ai",
+  "summary": "Salesforce in Claude GA (Dec 15) on Claude Team and Enterprise: adds Marketing, Revenue and Commerce skills to the 37 sales skills; Agent Identity, Agent Tracing (beta), artifact templates on AgentExchange; agent capacity included in existing editions (\"no separate access fee\"), Max for more. Legora: >50% of opportunities created/updated in Claude.",
+  "source": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "Pricing page splits Teams into Starter (from $3K/yr) and new Pro (from $10K/yr, \"enough credits for basic CRM enrichment\", discounted credit pricing) plus Enterprise; unmetered option now says \"Workflow credits are included and stay metered\" (was \"No meter on day-to-day work\"). Credit counts/rates still unpublished.",
+  "source": "https://www.zoominfo.com/pricing"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "zoominfo",
+  "type": "ai",
+  "summary": "GTM.ai releases (Dec 15): ZoomInfo MCP Server in Databricks Marketplace; data release adds ~1.95M mobiles, 203K emails, 442K net-new contacts weighted to India, UK, Brazil, Netherlands, Australia.",
+  "source": "https://gtm.ai/releases"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "hubspot",
+  "type": "ai",
+  "summary": "12 Days of Headless Day 9 (Dec 15): intent signals in Claude/ChatGPT - hiring, fundraising and engagement signals, segments of recently hiring companies, lookalike accounts across the book. Day 10 (Dec 16): HubSpot via agents on laptop, CarPlay, Ray-Ban glasses. No pricing.",
+  "source": "https://x.com/dharmesh/status/2132891580960788500"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "lusha",
+  "type": "ai",
+  "summary": "API/MCP v2.28.0 (Dec 16): saved and recent searches in MCP (saved_searches_list free; saved_search_run uses prospecting credits); zero-result searches suggest up to 3 saved searches.",
+  "source": "https://docs.lusha.com/changelog/overview"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "rox",
+  "type": "ai",
+  "summary": "Release notes (Dec 16): Rox Apps - custom interactive apps built from Rox Chat on live revenue data with agent actions - now available to all enterprise customers.",
+  "source": "https://docs.rox.com/release-notes/weekly-release"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "monaco",
+  "type": "site",
+  "summary": "Homepage hero \"Agents work. You close.\" -> \"Agents work. You grow.\"; \"Run your outreach\" -> \"Run your demand gen\".",
+  "source": "https://www.monaco.com"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 4 days to go. Sales Navigator still not listed in Gemini, ChatGPT, Claude or Copilot.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-16",
+  "competitor": "zoominfo",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 14 to Dec 16): ZoomInfo 82 to 78; Gong 69 to 66; Clay 57 to 55; Actively 19 to 21; Cognism 7 to 8; Rox 41 to 42; Monaco 19 to 18; others unchanged.",
+  "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
  }
 ]
