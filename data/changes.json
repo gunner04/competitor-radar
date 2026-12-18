@@ -1489,5 +1489,61 @@
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 14 to Dec 16): ZoomInfo 82 to 78; Gong 69 to 66; Clay 57 to 55; Actively 19 to 21; Cognism 7 to 8; Rox 41 to 42; Monaco 19 to 18; others unchanged.",
   "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "rox",
+  "type": "ai",
+  "summary": "Long-horizon Revenue Agent (early access) added to Dec 16 release notes after the Dec 16 snapshot: takes a revenue target and works toward it over days, weeks and months with persistent memory; plus Forecasting (deal health, evidence, scenarios). CEO (Dec 17): \"Rox can now be your entire Agentic CRM\", pitches migrating off Salesforce. No pricing.",
+  "source": "https://www.rox.com/docs/release-notes/release-notes"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "hubspot",
+  "type": "ai",
+  "summary": "12 Days of Headless Day 11 (Dec 17): ChatGPT ad campaigns, landing pages and ebooks created from ChatGPT; ad account performance via MCP. Day 12 (Dec 18): set up and launch a sequence from the agent, with enrollment checks and confirmation before send. No pricing. Inbound Agent pricing unchanged.",
+  "source": "https://x.com/TarahoneyAdham/status/2133927479886713091"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 2 days to go. Vendor reactions: Kimono opened its beta early citing the export change; outbound PSAs urge downloading before Dec 20. Sales Navigator still not listed in Gemini, ChatGPT, Claude or Copilot.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "seamless",
+  "type": "site",
+  "summary": "Homepage A/B test (experiment #884, hidden by default): variant adds \"Install in Claude / Codex / Cursor\" buttons that open the assistant with a setup prompt; \"Seamless agent\" finds, verifies and launches campaigns, \"free on every plan\"; panel shows \"Connection request pending. Sent 3 weeks ago.\"",
+  "source": "https://seamless.ai/"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "apollo",
+  "type": "ai",
+  "summary": "Launch partner for Anthropic \"Sign in with Claude\" (beta, Dec 16): users sign up for or connect the Apollo plugin with their Claude account. HubSpot listed as coming soon.",
+  "source": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "lusha",
+  "type": "site",
+  "summary": "\"AI recommendations\" renamed \"Top Leads\" (ranked list daily), now included on Free and Starter (previously not included); pricing FAQ: Pro includes 2 seats, grows to 10; Premium includes 5, grows to 25. Dec 18 guide \"How to use Lusha in ChatGPT\" (every plan incl. Free).",
+  "source": "https://www.lusha.com/pricing/"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "Pricing page adds \"Looking for SalesOS?\" card: SalesOS \"Now part of\" GTM One. Starter $3K / Pro $10K unchanged; credit counts unpublished; gtm.ai/pricing still says Teams. Demo a Day finale with Henry Schuck Dec 18 10 AM PT, no announcements yet.",
+  "source": "https://www.zoominfo.com/pricing"
+ },
+ {
+  "date": "2026-12-18",
+  "competitor": "rox",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 16 to Dec 18): Rox 42 to 44 (two Strategic AEs); Clay 55 to 54; Salesloft 18 to 17; UserGems 4 to 5; ZoomInfo 78 to 78 (7 added, 7 removed incl. SDR and demand-gen roles); others unchanged.",
+  "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
  }
 ]
