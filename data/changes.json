@@ -479,7 +479,7 @@
   "date": "2026-11-06",
   "competitor": "salesforce",
   "type": "site",
-  "summary": "Agentforce Memory policy update (blog Nov 3): 1.8× stated-fact recall, 2.2× on facts that change; GA since September.",
+  "summary": "Agentforce Memory policy update (blog Nov 3): 1.8\u00d7 stated-fact recall, 2.2\u00d7 on facts that change; GA since September.",
   "source": "https://www.salesforce.com/blog/agentforce-memory-update/"
  },
  {
@@ -1544,6 +1544,41 @@
   "competitor": "rox",
   "type": "jobs",
   "summary": "Jobs (raw posting counts, Dec 16 to Dec 18): Rox 42 to 44 (two Strategic AEs); Clay 55 to 54; Salesloft 18 to 17; UserGems 4 to 5; ZoomInfo 78 to 78 (7 added, 7 removed incl. SDR and demand-gen roles); others unchanged.",
+  "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
+ },
+ {
+  "date": "2026-12-21",
+  "competitor": "hubspot",
+  "type": "ai",
+  "summary": "12 Days of Headless bonus Day 13 (Dec 21): HubSpot Workflows support in Claude via MCP (coming soon to all agents). Analyze, create, edit and troubleshoot workflows in natural language with UI-mirrored permissions, Claude-specific admin controls, and confirmation before publish. No separate pricing.",
+  "source": "https://x.com/dharmesh/status/2135058569900765196"
+ },
+ {
+  "date": "2026-12-21",
+  "competitor": "zoominfo",
+  "type": "site",
+  "summary": "Shutting down standalone Lavender AI Email Coach on Dec 31, 2026 (three weeks after Dec 10 acquisition); lavender.ai confirms coach and help articles retire Dec 31. Demo a Day finale with Henry Schuck now gated on demand; Starter $3K / Pro $10K credit counts still unpublished and gtm.ai/pricing still lists Teams.",
+  "source": "https://www.lavender.ai"
+ },
+ {
+  "date": "2026-12-21",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Connections-export change went live Sunday Dec 20 (sellers on X confirm emails, companies and job titles are removed, leaving name, profile URL and connection date). Export connections help article (a566336) still says \"Last updated: 2 years ago\" with no Dec 20 note; Download your data (a1339364) still uses future tense.",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+ },
+ {
+  "date": "2026-12-21",
+  "competitor": "salesforce",
+  "type": "pricing",
+  "summary": "Agentforce pricing page adds Coworker ($50/user/mo), Max Edition ($550/user/mo), Agentforce Industries add-ons ($175/user/mo) and Agentforce add-ons ($150/user/mo) to the comparison table plus a currency-picker Coworker card. Highlighted BACA Systems using Salesforce in Claude across 1,400+ custom objects.",
+  "source": "https://www.salesforce.com/agentforce/pricing/"
+ },
+ {
+  "date": "2026-12-21",
+  "competitor": "rox",
+  "type": "jobs",
+  "summary": "Jobs (raw posting counts, Dec 18 to Dec 21): Rox 44 to 48 (+4 Enterprise AEs in SF, NY, Denver, Austin); Clay 54 to 55; Actively 21 to 22; Salesloft 17 to 18; Gong 66 to 65 (+1 Sr AI Backend Engineer, -2); ZoomInfo 78 to 78 (+2/-2); others unchanged.",
   "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
  }
 ]
