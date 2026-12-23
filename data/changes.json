@@ -1,1584 +1,1619 @@
 [
- {
-  "date": "2026-10-18",
-  "competitor": "us",
-  "type": "baseline",
-  "summary": "First seen: LinkedIn Sales Navigator (Sales intelligence (our product); pricing seat; AI Assistive; MCP unverified)",
-  "source": "https://scommunity.linkedin.com/product-release-announcements-107/your-sales-navigator-september-2026-release-is-here-it-works-where-you-work-9163"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "apollo",
-  "type": "baseline",
-  "summary": "First seen: Apollo.io (Data + engagement; pricing seat; AI Agentic; MCP yes)",
-  "source": "https://www.apollo.io/newsroom/announcements/apollo-delivers-gtm-outbound-execution-to-claude"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "zoominfo",
-  "type": "baseline",
-  "summary": "First seen: ZoomInfo (Data incumbent; pricing quote; AI Agentic; MCP yes)",
-  "source": "https://ir.zoominfo.com/news-releases/news-release-details/zoominfo-launches-gtmai-headless-gtm-context-layer-ground-every/"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "cognism",
-  "type": "baseline",
-  "summary": "First seen: Cognism (Data incumbent; pricing quote; AI AI features; MCP yes)",
-  "source": "https://www.cognism.com/changelog"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "clay",
-  "type": "baseline",
-  "summary": "First seen: Clay (GTM data orchestration; pricing credits; AI Agentic; MCP yes)",
-  "source": "https://www.clay.com/blog/sculpt-2026-recap"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "rox",
-  "type": "baseline",
-  "summary": "First seen: Rox (Agent-native revenue platform; pricing per-result; AI Agent-native; MCP unknown)",
-  "source": "https://www.rox.com/articles/revenue-on-autopilot"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "actively",
-  "type": "baseline",
-  "summary": "First seen: Actively (Agent-native revenue platform; pricing quote; AI Agent-native; MCP yes)",
-  "source": "https://www.businesswire.com/news/home/20260428810008/en/Actively-Raises-%2445M-Series-B-to-Scale-Intelligence-Led-Revenue-Platform"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "monaco",
-  "type": "baseline",
-  "summary": "First seen: Monaco (AI-native CRM; pricing credits; AI Agent-native; MCP unknown)",
-  "source": "https://www.globenewswire.com/news-release/2026/02/11/3236493/0/en/monaco-launches-ai-native-sales-platform-to-accelerate-revenue-growth-for-startups.html"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "salesforce",
-  "type": "baseline",
-  "summary": "First seen: Salesforce (CRM with agents; pricing credits; AI Agentic; MCP yes (Claudeforce beta))",
-  "source": "https://www.salesforce.com/news/stories/agentforce-sales-announcement/"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "hubspot",
-  "type": "baseline",
-  "summary": "First seen: HubSpot (CRM with agents; pricing per-result; AI Agentic; MCP unknown)",
-  "source": "https://www.hubspot.com/company-news/spring-2026-spotlight"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "commonroom",
-  "type": "baseline",
-  "summary": "First seen: Common Room (Zoom) (Signals / buyer intelligence; pricing credits; AI Agentic; MCP yes)",
-  "source": "https://www.zoom.com/en/blog/zoom-to-acquire-common-room/"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "usergems",
-  "type": "baseline",
-  "summary": "First seen: UserGems (Signals / buyer intelligence; pricing credits; AI Agentic; MCP yes)",
-  "source": "https://www.usergems.com/news/usergems-launches-mcp-ai"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "unify",
-  "type": "baseline",
-  "summary": "First seen: Unify (Signals / outbound agents; pricing seat; AI Agentic; MCP unknown)",
-  "source": "https://www.cleanlist.ai/blog/2026-08-02-b2b-data-tool-acquisitions-and-shutdowns-2026"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "outreach",
-  "type": "baseline",
-  "summary": "First seen: Outreach (Engagement suite; pricing quote; AI Agentic; MCP yes)",
-  "source": "https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "salesloft",
-  "type": "baseline",
-  "summary": "First seen: Salesloft (+Clari) (Engagement suite; pricing quote; AI AI features; MCP unknown)",
-  "source": "https://www.salesloft.com/company/newsroom/clari-salesloft-merger"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "gong",
-  "type": "baseline",
-  "summary": "First seen: Gong (Revenue intelligence; pricing quote; AI Agentic; MCP yes)",
-  "source": "https://www.gong.io/press/gong-launches-mission-big-dipper-revenue-harness"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "lusha",
-  "type": "baseline",
-  "summary": "First seen: Lusha (Contact data; pricing credits; AI AI features; MCP yes)",
-  "source": "https://www.lusha.com/blog/introducing-lusha-in-claude/"
- },
- {
-  "date": "2026-10-18",
-  "competitor": "seamless",
-  "type": "baseline",
-  "summary": "First seen: Seamless.AI (Contact data; pricing credits; AI AI features; MCP yes)",
-  "source": "https://www.prweb.com/releases/seamlessais-new-mcp-server-takes-you-from-prompt-to-closed-won-deal-302839077.html"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "lusha",
-  "type": "ai",
-  "summary": "Deep Intelligence shipped as one product on Oct 19: daily ranked accounts and contacts with fit score and dated signal, Buying Group (beta), Website Visits (beta, company-level, Pro+), all also via API and MCP. Daily list included in plans; Buying Group reveals use credits.",
-  "source": "https://www.lusha.com/blog/deep-intelligence-who-to-call-today/"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "Named a flagship data partner for Salesforce's Hunter outbound agent (Oct 15): data 'built into Hunter' with no separate login. Also an n8n GTM.AI node (Oct 12) and the Workbounce knowledge layer (Oct 14).",
-  "source": "https://ir.zoominfo.com/news-releases/news-release-details/zoominfo-named-flagship-data-partner-hunter-salesforces-new/"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "hubspot",
-  "type": "pricing",
-  "summary": "AI spend controls (Oct 15): default credit cap up to 50% above monthly credits, self-serve seat-to-credit swaps mid-contract, credit packs or Pay-as-You-Go. Prospecting Agent stays at $1 per recommended lead.",
-  "source": "https://www.hubspot.com/company-news/flexible-pricing"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "gong",
-  "type": "ai",
-  "summary": "Gong Enrich (Sep 30, Celebrate '26): native enrichment with launch partners Apollo, LeadIQ, Lusha, ZoomInfo and others; LinkedIn not listed. Also Agent Builder and Deep Mode.",
-  "source": "https://www.gong.io/press/new-revenue-ai-innovation-celebrate-26"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "apollo",
-  "type": "x",
-  "summary": "Promoted the Messaging OS beta on X (Oct 19): 'uses buying signals to help decide who to reach, when, and on which channel'. Still a waitlist.",
-  "source": "https://x.com/useapolloio/status/2112186733169405990"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "unify",
-  "type": "mail",
-  "summary": "Onboarding email (Oct 18) gives a sample prompt that verifies attendee titles 'using LinkedIn and verified website confirmation'.",
-  "source": "https://www.unifygtm.com"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "rox",
-  "type": "changelog",
-  "summary": "Release notes list an Oct 21 entry: Value App (sourced pipeline, estimated seller time saved), with Agents split into Automations and Outbound. Oct 14: workflow suggestions learned from repeated chat requests.",
-  "source": "https://docs.rox.com/development/release-notes/release-notes"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "outreach",
-  "type": "changelog",
-  "summary": "October release (rolling out Oct 8 to 27): Org Context that grounds every agent, Omni in Slack channels, Revenue Agent reporting (Amplify package).",
-  "source": "https://support.outreach.io/support/solutions/articles/159000436109-outreach-product-release-notes-october-2026"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "usergems",
-  "type": "site",
-  "summary": "Homepage case-study block now leads with MCP use: 'How Planful runs ABM from Claude with the UserGems MCP'. Pricing page unchanged.",
-  "source": "https://www.usergems.com/"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "zoominfo",
-  "type": "jobs",
-  "summary": "Open roles 105 to 104 (Greenhouse). New: Manager, GTM Customer Success; Senior GTM Enablement Manager. No new AI titles.",
-  "source": "https://www.zoominfo.com/careers"
- },
- {
-  "date": "2026-10-19",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged (plans page updated Sep 27, 2026). No public MCP.",
-  "source": "https://business.linkedin.com/sales-solutions/compare-plans"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "lusha",
-  "type": "ai",
-  "summary": "Published its MCP tools reference (Oct 16, first seen Oct 21): 50 tools, MCP on every plan including free; 1 credit per email, 5 per phone, 1 per search call of 1 to 25 results; CRM export up to 150 records per run to Salesforce and 100 to HubSpot. Enrichment accepts a LinkedIn URL. Cannot send or sequence.",
-  "source": "https://www.lusha.com/blog/usha-mcp-tools/"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "salesforce",
-  "type": "pricing",
-  "summary": "Agentforce pricing page adds Agentforce Coworker as a standalone SKU at $50 per user per month, all Coworker searches included, 30 MB indexing per user per month (not on the page Oct 19). Help docs cap seat-based use at 30 LLM calls per minute per user.",
-  "source": "https://www.salesforce.com/agentforce/pricing/"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "rox",
-  "type": "ai",
-  "summary": "Research post (Oct 12, first seen Oct 21) on its Autonomous Outbound Worker: an in-house reward model that scores cold emails, which Rox says agrees with SDR edits 80% of the time vs under 50% for GPT and Claude. Test set: 510 replies on 33,933 sends (1.5%).",
-  "source": "https://www.rox.com/articles/the-outbound-reward-model"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "gong",
-  "type": "jobs",
-  "summary": "Open roles 99 to 91 (Greenhouse). Seven titles removed, including DevOps, SRE, frontend and support; none added.",
-  "source": "https://job-boards.greenhouse.io/gongio"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "seamless",
-  "type": "x",
-  "summary": "Posted on X (Oct 21) that it has '40+ open roles across sales, legal, recruiting and marketing', all remote in the U.S.",
-  "source": "https://x.com/SeamlessAI/status/2112937052882743548"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "unify",
-  "type": "jobs",
-  "summary": "Open roles 10 to 11 (Ashby). New: Applied AI Engineer.",
-  "source": "https://jobs.ashbyhq.com/unify"
- },
- {
-  "date": "2026-10-21",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "Native integration with Exa (Oct 23) through GTM.AI: ZoomInfo company and contact data inside Exa agent workflows via Exa Connect, plus GTM.AI API and MCP access for builders. For mutual customers; no per-call price published.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-exa-native-integration"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "outreach",
-  "type": "site",
-  "summary": "Homepage headline changed to 'Stop renting software. Start hiring AI agents.' with 90% / 45% / 50% customer-story stats; the agentic carousel naming Outreach MCP, Omni and Agent Studio came off the homepage.",
-  "source": "https://www.outreach.ai"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "clay",
-  "type": "launch",
-  "summary": "Product roundup dated Oct 19 (first seen Oct 23): Metro Area Search across 151 countries, Signals to Workflows, Write to Audiences upsert, SCIM provisioning (beta).",
-  "source": "https://www.clay.com/changelog"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage copy: visitor product relabeled 'See companies visiting your site' (was 'See who's visiting your site'); new section 'The same verified answer, whether it's you asking or your AI'; '26 buying signals refreshed weekly' became '26 buying signal types'.",
-  "source": "https://www.lusha.com/"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "rox",
-  "type": "x",
-  "summary": "Posted an essay on 'RSI', revenue agents that improve with use (Oct 22); new homepage testimonial from a Director of GTM Engineering.",
-  "source": "https://x.com/rox_ai/status/2113392255302299712"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "zoominfo",
-  "type": "jobs",
-  "summary": "Open roles 105 to 100 (Greenhouse); four titles closed, none added.",
-  "source": "https://job-boards.greenhouse.io/zoominfo"
- },
- {
-  "date": "2026-10-23",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-10-26",
-  "competitor": "lusha",
-  "type": "launch",
-  "summary": "New \"Buying group mapping\" page (published Oct 25): signer, champion and daily user per account, scored, in the app, the API (25 companies per call) and Claude/ChatGPT, at one credit per contact.",
-  "source": "https://www.lusha.com/buying-group-mapping/"
- },
- {
-  "date": "2026-10-26",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage states signal refresh rates (most weekly, IT spend and website traffic monthly) and drops a \"90%\" phone-accuracy testimonial.",
-  "source": "https://www.lusha.com/"
- },
- {
-  "date": "2026-10-26",
-  "competitor": "rox",
-  "type": "changelog",
-  "summary": "Release notes: Rox Dialer 2.0 with power dialing, call logging, recordings, transcripts and AI summaries.",
-  "source": "https://docs.rox.com/development/release-notes/release-notes"
- },
- {
-  "date": "2026-10-26",
-  "competitor": "salesforce",
-  "type": "x",
-  "summary": "X post frames agent value as \"Agentic Work Units\", not tokens. Pricing unchanged.",
-  "source": "https://x.com/salesforce/status/2113681783954829371"
- },
- {
-  "date": "2026-10-26",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "apollo",
-  "type": "ai",
-  "summary": "New \"Apollo for Builders\" page: Apollo's own agent callable from Claude, ChatGPT, Cursor or any MCP/API client \"on every plan\"; handing a job is free, actions cost credits, the agent itself needs a paid plan.",
-  "source": "https://www.apollo.io/builders"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "ZoomInfo MCP (14 tools) and API launched inside Snowflake CoWork and Cortex Agents (Oct 30); bulk enrichment up to 10,000 records per request. Requires a ZoomInfo subscription.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-mcp-api-launch-snowflake"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "zoominfo",
-  "type": "site",
-  "summary": "Homepage swaps \"Trusted by 35,000+ fast-growing companies\" for \"The GTM data layer trusted by over half the Fortune 500\".",
-  "source": "https://www.zoominfo.com/"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "rox",
-  "type": "pricing",
-  "summary": "Pricing cards drop the monthly Agent Action allotments (10,000 and 15,000), add \"starts at\", and a plan comparison table appears; MCP support shows dashes on Individual and Teams.",
-  "source": "https://www.rox.com/pricing"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage rewritten around ICP scoring and CRM history; buying-signal types go from 26 to 30.",
-  "source": "https://www.lusha.com/"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "unify",
-  "type": "launch",
-  "summary": "Unify Dialer launched (Oct 28): power dialing with research and \"a reason to call\"; Power Dialer on the Business plan.",
-  "source": "https://www.unifygtm.com/dialer"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "salesforce",
-  "type": "x",
-  "summary": "Teases \"Agentforce Coworker\" with live demos on Nov 4; Hunter page retitled \"Your New Sales Agent\".",
-  "source": "https://x.com/salesforce/status/2115836199990350269"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "seamless",
-  "type": "x",
-  "summary": "Promotes a \"new Buyer Intent feature\" on X (Oct 27); not yet verified on its site.",
-  "source": "https://x.com/SeamlessAI/status/2115167923585048979"
- },
- {
-  "date": "2026-11-02",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Oct 26. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "ZoomInfo MCP connector launched in Notion AI through GTM.AI (Nov 3), its fifth agent surface since Oct 15. Works on \"any ZoomInfo plan\" if the Notion workspace is Business or Enterprise; \"some advanced tools require additional entitlements or credits.\"",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-launches-mcp-integration-notion"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "salesforce",
-  "type": "launch",
-  "summary": "Agentforce Coworker expansion (Nov 4): \"More than 185,000 users\", usage up 21x in three months; new Microsoft Teams surface, Google Workspace and Microsoft 365 connections, iOS/Mac/Windows apps; \"A new $50 per-user, per-month option\"; scheduled tasks from December.",
-  "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "clay",
-  "type": "changelog",
-  "summary": "Changelog (Nov 2): Workflow Credit Limits (\"Cap credit spend on individual workflows\"), MCP Client Allowlisting by domain, Audiences hard delete via API; Auto-mode for Claygent (Oct 27).",
-  "source": "https://www.clay.com/changelog"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "clay",
-  "type": "x",
-  "summary": "Clay's own test on X (Nov 3): its native Account Agent vs a general-purpose agent on Salesforce + Gong over MCP, \"6.4x fewer input tokens. Answered 2.6x faster.\" Vendor-run test.",
-  "source": "https://x.com/clay/status/2117686387331772591"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "seamless",
-  "type": "site",
-  "summary": "Buyer Intent verified on site (listed in the menu since at least Oct 26): third-party co-op intent, \"nearly 4 million unique domains through 16.4 billion interactions each month across 5,000+ sites\"; custom pricing. CRO no longer listed on the leadership page.",
-  "source": "https://seamless.ai/products/buyer-intent-data"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage hero now reads \"Give your team and AI agents the GTM intelligence...\" and \"Rank accounts against your ICP\".",
-  "source": "https://www.lusha.com/"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "salesforce",
-  "type": "site",
-  "summary": "Agreed to acquire Cresta (Nov 2), voice agents and conversation intelligence for Service Cloud. Service, not prospecting.",
-  "source": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/"
- },
- {
-  "date": "2026-11-04",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 2. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-06",
-  "competitor": "salesforce",
-  "type": "launch",
-  "summary": "Koa Decisions: next HyperClassifier decision model for Agentforce routing; millisecond single-step decisions; multimodal (image/audio); planned flows/Apex/prompt templates/API.",
-  "source": "https://www.salesforce.com/news/stories/koa-decisions-salesforce-decision-models/"
- },
- {
-  "date": "2026-11-06",
-  "competitor": "clay",
-  "type": "launch",
-  "summary": "Open-sourced Paid Alumni Job Changers play: champion job-change as buying signal; Marketplace skill for Claude Code/Cursor; Salesforce + Gong Engage handoff.",
-  "source": "https://www.clay.com/blog/how-we-turn-a-champions-departure-into-a-buying-signal"
- },
- {
-  "date": "2026-11-06",
-  "competitor": "outreach",
-  "type": "site",
-  "summary": "AI Agent Cookbook / Agent Recipes page live in nav (Personalization, win-back, displace competition, churn, expansion recipes).",
-  "source": "https://www.outreach.ai/resources/recipes"
- },
- {
-  "date": "2026-11-06",
-  "competitor": "salesforce",
-  "type": "site",
-  "summary": "Agentforce Memory policy update (blog Nov 3): 1.8\u00d7 stated-fact recall, 2.2\u00d7 on facts that change; GA since September.",
-  "source": "https://www.salesforce.com/blog/agentforce-memory-update/"
- },
- {
-  "date": "2026-11-06",
-  "competitor": "hubspot",
-  "type": "x",
-  "summary": "Teased \"one more thing coming soon\" on X (Nov 5); product not named.",
-  "source": "https://x.com/HubSpot/status/2118357850854424877"
- },
- {
-  "date": "2026-11-06",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 4. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-09",
-  "competitor": "clay",
-  "type": "pricing",
-  "summary": "Data-warehouse connection (Snowflake, Fivetran, Postgres, Databricks, BigQuery) moved from Growth ($446/mo) to Enterprise only; Growth card dropped \"Auto-sync with data warehouse\". Prices unchanged.",
-  "source": "https://www.clay.com/pricing"
- },
- {
-  "date": "2026-11-09",
-  "competitor": "gong",
-  "type": "ai",
-  "summary": "Agent Builder explainer by VP Product: custom agents on Revenue Graph and Revenue Harness turn call-derived signals into actions; MCP extends Skills and agents. No price or GA date.",
-  "source": "https://www.gong.io/blog/gong-agent-builder-revenue-signals-action"
- },
- {
-  "date": "2026-11-09",
-  "competitor": "rox",
-  "type": "launch",
-  "summary": "Rox Browser Extension terms published (last updated Nov 8): capture from a webpage, query a third-party enrichment provider, write to connected CRM; sites not named.",
-  "source": "https://www.rox.com/legal/rox-browser-extension-terms-of-use"
- },
- {
-  "date": "2026-11-09",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Public \"What's new in Lusha\" releases page added to nav (18 entries, API/MCP filters; newest Oct 26 CRM AutoSync).",
-  "source": "https://www.lusha.com/releases/"
- },
- {
-  "date": "2026-11-09",
-  "competitor": "apollo",
-  "type": "x",
-  "summary": "X: TAM-sizing prompt for Apollo's AI assistant (Nov 9) and scheduled agents setup (Nov 7).",
-  "source": "https://x.com/useapolloio/status/2119828080810188972"
- },
- {
-  "date": "2026-11-09",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 6. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "GTM Context Graph product page (first seen; linked from homepage): graph of accounts, contacts, engagements, signals; exposed to agents \"through APIs and MCP\". X post same day pitches buying-committee mapping beyond org charts. No price.",
-  "source": "https://www.zoominfo.com/gtm-context-graph"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "actively",
-  "type": "launch",
-  "summary": "Zillow Rentals rolling out Actively agents after a 4-week pilot (Nov 10); Zillow building a \"Sales Hub\" on Actively APIs. Actively cites 80%+ approval and action rates.",
-  "source": "https://www.actively.ai/blog/actively-zillow-rentals-proactive-ai-agents"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "clay",
-  "type": "launch",
-  "summary": "Roundup week of Nov 2 (dated Nov 9): Definitive Healthcare integration, Workflow Templates, Salesforce proxy support, Audiences segment tags.",
-  "source": "https://www.clay.com/changelog"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "salesforce",
-  "type": "ai",
-  "summary": "ROI Report: Sales Cloud Agents (Nov 10), survey of 24 customers: agents save reps an average of six hours per week; 63% report more accurate CRM data.",
-  "source": "https://www.salesforce.com/news/stories/how-ai-agents-improve-crm-data-accuracy/"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "apollo",
-  "type": "x",
-  "summary": "X: video on building a sequence-ready audience with the Apollo MCP (Nov 11).",
-  "source": "https://x.com/useapolloio/status/2120504085304500285"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "unify",
-  "type": "site",
-  "summary": "Removed \"Compare\" nav links (vs Apollo, Clay, Outreach, Salesloft, others).",
-  "source": "https://www.unifygtm.com"
- },
- {
-  "date": "2026-11-11",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 9. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-13",
-  "competitor": "rox",
-  "type": "launch",
-  "summary": "$100M Series B at $1.3B valuation (Nov 11), co-led by General Catalyst and March Capital; Rox cites >700% NRR and plans a 5x US commercial team (Fortune).",
-  "source": "https://www.prnewswire.com/news-releases/rox-raises-100-million-series-b-at-1-3-billion-valuation-to-grow-revenue-for-the-global-2000--302936434.html"
- },
- {
-  "date": "2026-11-13",
-  "competitor": "rox",
-  "type": "ai",
-  "summary": "Databricks Ventures strategic investment (Nov 13): warehouse-native revenue agent on Unity Catalog; buyers can apply Rox spend to their Databricks commit.",
-  "source": "https://www.rox.com/articles/rox-announces-strategic-investment-from-databricks-ventures-as-part-of-100m-series-b-at-1.3b-valuation"
- },
- {
-  "date": "2026-11-13",
-  "competitor": "outreach",
-  "type": "changelog",
-  "summary": "November release (Nov 12 to Dec 8): 11 new MCP server tools (end-to-end sequence build, calls, Kaia scorecards, email/LinkedIn/SMS template search); MCP connectors accept org or personal API keys; Amplify add-on.",
-  "source": "https://support.outreach.io/support/solutions/articles/159000437513-outreach-product-release-notes-november-2026"
- },
- {
-  "date": "2026-11-13",
-  "competitor": "hubspot",
-  "type": "site",
-  "summary": "Leadership transition (Nov 12): co-founder Brian Halligan returns as CEO to lead a \"refounding\"; Yamini Rangan steps down; guidance reaffirmed.",
-  "source": "https://www.hubspot.com/company-news/leadership-transition"
- },
- {
-  "date": "2026-11-13",
-  "competitor": "usergems",
-  "type": "site",
-  "summary": "FAQ now says high-intent accounts surface \"within hours\" (was \"within days\"); Planful story retitled to ABM & events from Claude via UserGems MCP.",
-  "source": "https://www.usergems.com/"
- },
- {
-  "date": "2026-11-13",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 11. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-16",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "Homepage and pricing rewritten around \"Paid for once\": an exported or enriched record keeps updating free for 365 days (\"A contact you paid for in March reflects their July job change\"); API, MCP & CLI \"Priced on usage, not seats\"; warehouse delivery \"Contracted per dataset\". Still no list prices. New pages served to about half of loads (A/B test or staged rollout).",
-  "source": "https://www.zoominfo.com/pricing"
- },
- {
-  "date": "2026-11-16",
-  "competitor": "gong",
-  "type": "changelog",
-  "summary": "November release (first seen Nov 16): Enrich runs as an agent action; Apollo (own API key) and Firmable added as Enrich providers; to-do when a contact is \"no longer at the company\"; agents reach Salesforce, Jira, Zendesk over MCP (admin-gated writes); Data Extractors move to credits.",
-  "source": "https://help.gong.io/docs/our-monthly-updates"
- },
- {
-  "date": "2026-11-16",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage title now \"B2B Data and Intelligence for GTM Teams and AI Agents\" (was \"AI Prospecting\"). Nov 16 blog targets users of Explorium's Vibe Prospecting, which shuts down Dec 2, 2026.",
-  "source": "https://www.lusha.com/blog/vibe-prospecting-alternatives/"
- },
- {
-  "date": "2026-11-16",
-  "competitor": "hubspot",
-  "type": "x",
-  "summary": "X: \"HubSpot Shipped\" live product show, first episode Nov 19 at 10 a.m. ET; teaser shows \"Self-improving outreach\" under Prospecting.",
-  "source": "https://x.com/HubSpot/status/2122329027083968872"
- },
- {
-  "date": "2026-11-16",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 13. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "ChatGPT for Sales launch partner (Nov 17): ZoomInfo Sales plugin on GTM.ai with seven workflows and interactive list-builder views (\"Get a working ZoomInfo list back, not a text table\").",
-  "source": "https://www.businesswire.com/news/home/20261117926049/en/ZoomInfo-Launches-Sales-Plugin-Extensions-for-ChatGPT-Through-GTM.AI"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "clay",
-  "type": "ai",
-  "summary": "Relaunched Clay MCP plugin for ChatGPT for Sales (Nov 17): build audiences, enrichment workflows and Sequencer campaigns in chat; works on every plan including free, same credits as the app.",
-  "source": "https://www.unite.ai/clay-adds-sales-workflow-building-and-previews-to-chatgpt-plugin/"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "commonroom",
-  "type": "ai",
-  "summary": "ChatGPT for Sales partner (Nov 17): plain-English segments, bulk actions, sequence enrollment; lists up to 1,000 records sorted by recent activity or job changes.",
-  "source": "https://www.commonroom.io/blog/chatgpt-for-sales/"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "rox",
-  "type": "ai",
-  "summary": "\"Rox in ChatGPT for Sales\" (Nov 17): prospect and reach out from chat; Dots agents watch deals and prep meetings.",
-  "source": "https://x.com/rox_ai/status/2122823653670998051"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "hubspot",
-  "type": "pricing",
-  "summary": "\"HubSpot is headless\" pricing (Nov 17): Claude/ChatGPT/Gemini/Copilot access, MCP server and Agent CLI included per seat; third-party agents use plan API capacity, no credits; governed agent environment runs on credits (rates not published). CRM now in the ChatGPT sidebar (Nov 18).",
-  "source": "https://www.hubspot.com/company-news/pricing-headless"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "salesforce",
-  "type": "launch",
-  "summary": "Copilotforce with Microsoft (Nov 17, Ignite): Salesforce in Microsoft Copilot (public preview, 38+ sales skills via Salesforce MCP), grounded in Outlook and Teams relationships; Sales Cloud in Teams in pilot; Data 360 and Fabric zero-copy.",
-  "source": "https://www.salesforce.com/news/stories/copilotforce-announcement/"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "zoominfo",
-  "type": "site",
-  "summary": "\"Paid for once\" pages now served on 1 of 22 loads (5 of 12 on Nov 16); old homepage and pricing are the default again.",
-  "source": "https://www.zoominfo.com/pricing"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "lusha",
-  "type": "x",
-  "summary": "X: Lusha Signals (job changes, promotions, hiring surges) now in the HubSpot App Marketplace (Nov 18).",
-  "source": "https://x.com/LushaData/status/2123076178445578565"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "gong",
-  "type": "jobs",
-  "summary": "Jobs: \"Land\" sales roles re-titled \"Foundations\"; 78 to 74 unique titles.",
-  "source": "https://boards.greenhouse.io/gongio"
- },
- {
-  "date": "2026-11-18",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 16. Not named among ChatGPT for Sales or Microsoft Copilot sales plugins. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "actively",
-  "type": "ai",
-  "summary": "Actively plugin for ChatGPT (Nov 19): per-account intelligence in ChatGPT Work or Codex, with prompts for account selection and \"who the rep should contact next\". AppFolio rolled out Actively agents to BDR and AE teams (Nov 19).",
-  "source": "https://www.actively.ai/blog/actively-now-available-in-chatgpt"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "rox",
-  "type": "launch",
-  "summary": "Integration with Microsoft Dynamics 365 Sales (release dated Nov 19): deploy the Rox revenue agent alongside an existing Dynamics CRM.",
-  "source": "https://www.rox.com/articles/rox-announces-new-integration-with-microsoft-dynamics-365-sales"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "outreach",
-  "type": "ai",
-  "summary": "Outreach Skills for ChatGPT (21 workflows) and new MCP connectors incl. G2 intent (Nov 18). Skills require the Amplify add-on with MCP Server enabled.",
-  "source": "https://www.outreach.ai/company/newsroom/outreachs-headless-architecture-powers-new-outreach-skills-for-chatgpt-as-its-connector-suite-for-mcp-tm-grows"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "commonroom",
-  "type": "launch",
-  "summary": "Nov 18 release (Common Room by Zoom): ChatGPT app \"included on every Common Room plan. No upsell.\"; enrichment and prospecting in Zoom Revenue Accelerator; Fast Enrichment API; Agentic Workflow Builder in ZRA Elite; Luma event signals.",
-  "source": "https://www.commonroom.io/blog/agentic-workflows-richer-data-smarter-outreach/"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "salesforce",
-  "type": "pricing",
-  "summary": "Agentforce Coworker update (Nov 19): 185,000+ users (vendor-reported); $50 per user per month SKU and Microsoft 365 / Google Workspace connections available now; Teams app and Coworker MCP server GA in November; scheduled tasks in December.",
-  "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "clay",
-  "type": "pricing",
-  "summary": "Pricing grid adds CLI/API search caps per 30 days (Free 100, Launch and Growth 1M, Enterprise 10M), global agent from Launch up, and Clay MCP for Reps on all plans (first seen Nov 20).",
-  "source": "https://www.clay.com/pricing"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "apollo",
-  "type": "launch",
-  "summary": "Nevara co-founders join Apollo R&D (Nov 18) to deliver the GTM Harness, 24x7 background agents and call intelligence; trade press reports an acquisition.",
-  "source": "https://www.apollo.io/magazine/nevara-co-founders-join-apollo-to-build-the-future-of-ai-go-to-market"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "Qualified (Salesforce) upgraded Piper's ZoomInfo integration to the GTM.AI API for reverse-IP company and contact enrichment (Nov 20).",
-  "source": "https://www.businesswire.com/news/home/20261120860655/en/Qualified-Upgrades-Its-ZoomInfo-Integration-to-the-GTM.AI-API-Bringing-Verified-Company-and-Contact-Data-to-Piper"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "zoominfo",
-  "type": "site",
-  "summary": "\"Paid for once\" pages served on 7 of 18 loads (1 of 22 on Nov 18); test still running.",
-  "source": "https://www.zoominfo.com/pricing"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "hubspot",
-  "type": "ai",
-  "summary": "HubSpot Shipped (Nov 19): agents in Breeze Assistant on mobile. Governed-agent credit rates still unpublished.",
-  "source": "https://www.hubspot.com/new"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "gong",
-  "type": "ai",
-  "summary": "November release: API / MCP usage and rate-limit report for admins (hourly allowed and denied calls by endpoint or tool).",
-  "source": "https://help.gong.io/docs/generate-an-api-and-mcp-usage-report"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "unify",
-  "type": "jobs",
-  "summary": "Jobs: added BDR Manager and SDR Manager; 9 to 11 unique titles.",
-  "source": "https://jobs.ashbyhq.com/unify"
- },
- {
-  "date": "2026-11-20",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 18. Not named in this window's ChatGPT or Dynamics partner launches. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "salesforce",
-  "type": "pricing",
-  "summary": "Agentforce add-ons list price raised from $125 to $150 per user/month; Industries add-ons from $150 to $175 (changed between Nov 20 and Nov 23, no announcement). Coworker $50, User License $5 and Max Edition from $550 unchanged.",
-  "source": "https://www.salesforce.com/agentforce/pricing/"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "GTM One rolling out: a 'next generation ZoomInfo product' that unifies Copilot, SalesOS, GTM Workspace, Chorus and GTM Studio on a Context Graph that combines ZoomInfo data with the customer's CRM, calendars, inboxes and call recordings. Admin-enabled; onboarding webinars Nov 24, Nov 30 and Dec 3.",
-  "source": "https://gtm.ai/docs/gtm-one/home/overview-of-gtmone"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "zoominfo",
-  "type": "x",
-  "summary": "Partner early-access walkthroughs of GTM One (video Nov 18, Home screenshot Nov 20). Posted by members of ZoomInfo's partner program.",
-  "source": "https://x.com/harriskennyx/status/2123055374873907330"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "commonroom",
-  "type": "ai",
-  "summary": "Nov 20 feature list: the Chrome extension shows Common Room profiles in a side pane on LinkedIn, Salesforce, HubSpot, Outreach, Salesloft and Nooks, and 'Add and enrich contact' pulls people in from LinkedIn. Included on all plans.",
-  "source": "https://www.commonroom.io/blog/ai-sales-agents-human-approval-new-features/"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "monday CRM integration through the API Connector, powered by GTM.AI (Nov 23). Enrichment uses ZoomInfo credits.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/monday-crm-zoominfo-api-integration"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "zoominfo",
-  "type": "site",
-  "summary": "'Paid for once' variant still in rotation: 3 of 11 homepage loads and 6 of 11 pricing loads (7 of 18 on Nov 20).",
-  "source": "https://www.zoominfo.com/pricing"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "gong",
-  "type": "site",
-  "summary": "Homepage rebuilt: the headline is now 'More wins, less work.', the title changed from 'Revenue AI OS' to 'Revenue AI', and the 'Product' nav is now 'Platform'.",
-  "source": "https://www.gong.io/"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "actively",
-  "type": "changelog",
-  "summary": "Blog (Nov 20): 'Goal Engineering: How LangChain and Actively Design Agent Goals'. Actively now calls itself one of OpenAI's launch partners for ChatGPT for Sales.",
-  "source": "https://www.actively.ai/blog"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "salesloft",
-  "type": "jobs",
-  "summary": "Jobs: 21 to 24 unique titles (finance and customer success roles).",
-  "source": "https://job-boards.greenhouse.io/salesloft"
- },
- {
-  "date": "2026-11-23",
-  "competitor": "us",
-  "type": "site",
-  "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 20. Still not listed in ChatGPT for Sales. No public MCP.",
-  "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "us",
-  "type": "site",
-  "summary": "LinkedIn Download-my-data page now carries a notice (seen by users Nov 19 and 22): from December 2026 the connections export drops email address, current company and job title; first name, last name, URL and connected-on date remain. No LinkedIn announcement or help-page update yet (third-party reporting). Favours us: relationship tools lose an input; the full network stays in LinkedIn.",
-  "source": "https://tin.computer/blog/export-linkedin-connections"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "us",
-  "type": "ai",
-  "summary": "OpenAI plugin directory lists a LinkedIn plugin (developer LinkedIn): look up a professional by name, see title, company, location, follower count. Lookup only; no Sales Navigator listing, no public Sales Navigator MCP (trade reports: SNAP closed to new partners; Hiring Pro in Claude Oct 21).",
-  "source": "https://openai.com/business/plugins/linkedin/"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "GTM One pricing model (Q3 call Nov 4; credits doc Nov 13): hybrid fixed data-credit arrangements plus AI credits; MCP, CLI and API draw from the same pools; no published credit prices; GTM One also inside Salesforce (Nov 9). Pricing-page nav variant now groups by use case and role with Build with ZoomInfo: API, MCP, CLI. Paid for once seen on 4/8 homepage and 3/8 pricing loads.",
-  "source": "https://gtm.ai/docs/gtm-one/audiences/overview-of-credits"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "salesforce",
-  "type": "changelog",
-  "summary": "Agentforce Coworker: scheduled tasks and Daily Digest still expected in December 2026; Teams, mobile, desktop and Coworker MCP server GA in November. Agentforce add-ons still $150 (Industries $175).",
-  "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "clay",
-  "type": "ai",
-  "summary": "OpenAI customer story (Nov 24): Clay in ChatGPT and Codex on GPT-6 models; Clay says it is working on inbound sales development features that would let an agent show a product to a prospect.",
-  "source": "https://openai.com/business/customer-stories/clay-plugins-openai/"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage now says 32 signal types (26 on Nov 23); pricing page text now includes the plan table (Starter $49.90 a month, Pro $69.90, Premium $399.90, Scale custom; credits 400, 600, 3,400); earlier capture lacked the table so a price change cannot be confirmed.",
-  "source": "https://www.lusha.com/pricing/"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "rox",
-  "type": "changelog",
-  "summary": "Release notes Nov 25: Apps on Home widgets and local calling hours in Sequences and Dialer (rolling out).",
-  "source": "https://docs.rox.com/development/release-notes/release-notes"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "usergems",
-  "type": "launch",
-  "summary": "Redesigned AI Chrome Extension (Nov 20): Gem-E panel inside Salesforce, HubSpot, Outreach, Salesloft and Gong Engage; site navigation renamed (Data and Signals, Research Agent, Writing Agent).",
-  "source": "https://www.usergems.com/news/usergems-redesigned-ai-chrome-extension"
- },
- {
-  "date": "2026-11-25",
-  "competitor": "clay",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Nov 23 to 25): Clay 57 to 60; ZoomInfo 92 to 93; Salesloft 26 to 24; Actively 20 to 18; Cognism 15 to 14.",
-  "source": "https://jobs.ashbyhq.com/claylabs"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "us",
-  "type": "baseline",
-  "summary": "LinkedIn Help (Download your data) now states that beginning December 20, 2026 the connections export drops connections' email address, current company and title (name, profile URL and connected-on date stay), citing connections' privacy. Went viral Nov 26-27 (two X posts ~804K and ~455K impressions, wrongly citing Dec 1); India Today covered it Nov 27. Favours us on D2.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a1339364"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "zoominfo",
-  "type": "api",
-  "summary": "ZoomInfo Bulk API (Nov 24): one asynchronous job searches, matches and enriches up to 100,000 records (vs 10,000 via standard Search APIs), CSV/JSON/JSONL in and out; consumes data credits under the Records Under Management model, no public rates. GTM One Slack search previews Nov 25. Paid for once on 3/8 homepage and 4/8 pricing loads.",
-  "source": "https://gtm.ai/releases"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "cognism",
-  "type": "ai",
-  "summary": "New MCP & API product page (nav item marked New): MCP connector read-only for Claude/ChatGPT, Connect API for CRMs and warehouses; one credit pool across MCP, API, platform and extension, no separate MCP subscription; territories and per-rep credit limits carry over to agents. No published rates.",
-  "source": "https://www.cognism.com/mcp-api"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "salesforce",
-  "type": "changelog",
-  "summary": "Agentforce Coworker scheduled tasks and Daily Digest still expected in December 2026; no change on Agentforce pricing (add-ons $150).",
-  "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "hubspot",
-  "type": "pricing",
-  "summary": "Reported catalog figures (PPC Land via Business of GTM, Nov 25): API capacity packs $500 a month, max two; credits $0.010 pay-as-you-go. Governed agent-at-scale rates still unpublished.",
-  "source": "https://businessofgtm.com/articles/outreach-hubspot-chatgpt-agent-pricing"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "monaco",
-  "type": "site",
-  "summary": "Two comparison posts Nov 26 listing Monaco against Salesforce, HubSpot, Gong, Outreach, Apollo and Clay.",
-  "source": "https://www.monaco.com/blog"
- },
- {
-  "date": "2026-11-27",
-  "competitor": "zoominfo",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Nov 25 to 27): ZoomInfo 93 to 89; Rox 39 to 41; Clay 61 to 62; Gong 81 to 82. No Black Friday offers on any tracked vendor's pricing page.",
-  "source": "https://boards.greenhouse.io/zoominfo"
- },
- {
-  "date": "2026-11-30",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "GTM.AI public self-serve price list (tracked from Nov 30): 1,000 data + 1,000 AI credits free; top-ups from $20, no seat fees; data credits $0.45 (100) to $0.25 (100,000) per record; AI credits $0.05 flat; self-serve capped at 5 requests a second across 5 apps; \"70% off your first data credit purchase ... for a limited time\" (launch promo, the only discount seen on a tracked vendor page over Black Friday/Cyber Monday). Paid for once back on 6/8 homepage and 6/8 pricing loads (3/8 and 4/8 on Nov 27).",
-  "source": "https://gtm.ai/pricing"
- },
- {
-  "date": "2026-11-30",
-  "competitor": "usergems",
-  "type": "site",
-  "summary": "CEO post (Nov 30) pitches a \"Live Identity Graph\" of accounts, contacts and signals that \"updates continuously ... checks who has left, who has been promoted\", queried by agents via the UserGems MCP and API. Scoring renamed \"Scoring & Buying Stages\"; homepage FAQ dropped the money-back guarantee sentence (pricing meta description still mentions it).",
-  "source": "https://www.usergems.com/blog/ai-only-as-good-as-gtm-graph"
- },
- {
-  "date": "2026-11-30",
-  "competitor": "salesforce",
-  "type": "launch",
-  "summary": "AWS re:Invent (Nov 30): Salesforce plugin for AWS Quick in beta (\"powered by AIforce\"; seller skills for call summaries, finding opportunities, updating deals within Salesforce permissions); Tableau and Informatica plugins GA; Informatica MCPs GA in Bedrock AgentCore and AWS Agent Registry. Coworker scheduled tasks and Daily Digest still \"Expected in December 2026\"; Coworker included in Starter and Pro Suite (blog Nov 23).",
-  "source": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
- },
- {
-  "date": "2026-11-30",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change follow-through: Download your data help page still says Dec 20, 2026; the separate Export connections help article has no Dec 20 note yet. X posts continued at low reach (top ~1,000 impressions Nov 28-30), some still citing Dec 1. No public reaction from tracked vendors.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-11-30",
-  "competitor": "lusha",
-  "type": "pricing",
-  "summary": "No Black November or Cyber Monday banner on Lusha pricing (standard \"Pay yearly (20% off)\"); a ZoomInfo blog claims \"up to 35% off\" yearly during a Black November offer, not confirmed on Lusha's page. No Cyber Monday offers on any tracked vendor pricing page.",
-  "source": "https://www.lusha.com/pricing/"
- },
- {
-  "date": "2026-11-30",
-  "competitor": "gong",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Nov 27 to 30): Gong 82 to 78; ZoomInfo 89 to 88; Salesloft 24 to 23; Clay 62 to 63; others unchanged.",
-  "source": "https://boards.greenhouse.io/gongio"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "GTM One generally available (Dec 1) and new pricing (Dec 2): no per-seat licenses, unlimited users and every capability in every package (Chorus, WebSights, intent, ad audiences to LinkedIn and Meta, champion job changes). Teams packages from $3K a year; Enterprise adds SCIM, Data Passport and a higher API rate limit. Two credit types (ZoomInfo credits for data, Workflow credits for agent work), credit package or unmetered (fair use). Records paid for once, shared across the company, free to update for 12 months. \"Paid for once\" on 8/8 homepage and 8/8 pricing loads. CFO at UBS (Nov 30): migration Q4 to Q1 about six months before renewal; API/MCP consumption more than doubled in Q3.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-gtm-one-flexible-pricing"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "salesloft",
-  "type": "pricing",
-  "summary": "Pricing & Packaging page replaces the talk-to-sales page: three packages (Sales execution, Revenue predictability, Connected revenue; FAQ: Engage IQ, Forecast IQ, Revenue System), no dollar figures. Per user, \"not credits or usage\"; \"30-40% less than comparable platforms\"; every package includes conversation intelligence, CRM Sync, Analytics and MCP Read; agents are per-seat add-ons.",
-  "source": "https://www.salesloft.com/pricing"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "B2B Data Decay Report 2026 (Dec 2): 12.17% of US VP and C-suite sales leaders changed employer in 12 months (18,976 of 155,900); 24.67% over 24 months, 33.85% over 36. Counts only detected employer changes, so \"every rate is a floor.\" Says the widely quoted 22.5%, 30% and 70% decay figures have no traceable method.",
-  "source": "https://www.lusha.com/blog/b2b-data-decay-report-2026/"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "clay",
-  "type": "launch",
-  "summary": "Workflows generally available (Dec 2): search trigger up to 5M people or companies, waterfalls, Bombora intent, credit limits and budgets, version history. Week-of-Nov-23 roundup: Agent Spend Controls (one budget and credit limit per user across Global Agent, MCP, API and CLI), Workflow Functions, Add Person to Sequence.",
-  "source": "https://www.clay.com/blog/workflows-generally-available"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "gong",
-  "type": "ai",
-  "summary": "Gong MCP client lets Gong Assistant and Custom Agents act in other tools (Vidyard, Canva, Accord, Trumpet and others in the Gong Collective); previously agents could act only inside Gong. Gong Labs Playback 2026 covers 20.6M conversations.",
-  "source": "https://www.gong.io/blog/gong-collective-integrations-dec-2026"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "usergems",
-  "type": "site",
-  "summary": "Homepage hero now \"Every in-market buyer. Every channel. Prove it worked.\"; pricing page dropped three money-back-guarantee lines (one \"Results guaranteed\" line remains); listed address moved from San Francisco to Miami.",
-  "source": "https://www.usergems.com/"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "salesforce",
-  "type": "changelog",
-  "summary": "Agentforce Coworker scheduled tasks and Daily Digest still \"Expected in December 2026\". Missionforce Foundry for government launched Dec 1. Q3 FY27 earnings Dec 2, 2 PM PT.",
-  "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Download your data still says Dec 20, 2026; Export connections help article still unchanged. No tracked vendor reaction. A few low-reach X posts (under 100 impressions) said Sales Navigator \"hasn't kept up.\"",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-02",
-  "competitor": "clay",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Nov 30 to Dec 2): Clay 63 to 66; ZoomInfo 88 to 91; Salesloft 23 to 20; Gong 78 to 77; Actively 18 to 19; others unchanged.",
-  "source": "https://jobs.ashbyhq.com/claylabs"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "GTM Context Graph release (Dec 3): \"the live map of every account, the people in it and the history between them\"; resolves CRM, call, email and third-party records; \"self-healing\" with job changes verified by multiple sources and human researchers; automatically tags CRM contacts who switched jobs and finds people present in conversations but absent from the CRM. ZoomInfo says Demo a Day averages about 800 registrations a day.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-gtm-context-graph-stays-current"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "zoominfo",
-  "type": "api",
-  "summary": "GTM One Agent Teams can be called through a REST API and the MCP server (agent team entry points); credits can be bought in a Web Store inside Billing (Dec 3). Paid for once and Teams from $3K on 8 of 8 pricing loads; GTM One credit dollar rates still unpublished.",
-  "source": "https://gtm.ai/docs/gtm-one/agent-teams/choose-where-an-agent-team-can-be-called-from"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "salesforce",
-  "type": "pricing",
-  "summary": "Agent access pricing (Dec 2): personal agents included with seats, pooled monthly allowance of 200 (Starter/Pro Suite), 500 (Enterprise/Unlimited), 5,000 (Core/Advanced) or 12,500 (Max/Agentforce 1) actions per user; enterprise agents metered from the first action at $0.01 (Standard) or $0.10 (Advanced) in Flex Credits; mandatory agent registration. Registration GA Dec 8, enterprise and partner agents targeted February; no metering before 30 days' notice.",
-  "source": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "salesforce",
-  "type": "ai",
-  "summary": "ChatGPTforce with OpenAI (Dec 2): enhanced Salesforce in ChatGPT plugin on the new MCP server, voice, OpenAI dots proactive agents. Agent Identity (GA Dec 8) and Agent Memory knowledge graph (GA) on Dec 3. Q3 FY27: revenue $11.6B (+13%), weekly MCP calls more than 6x Q/Q, no Agentforce ARR figure disclosed. Coworker scheduled tasks still \"Expected in December 2026\".",
-  "source": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "hubspot",
-  "type": "api",
-  "summary": "MCP server expansion (Dec 3): dynamic segments and lists, brand context, social publishing, data-model tools, contact imports, property history, read-only Sensitive Data, natural-language search across calls, emails, notes and files. ChatGPT Ads integration with closed-deal attribution and an unpriced AI Growth Bundle (Dec 4, per secondary reports).",
-  "source": "https://www.weekcrm.com/news/2026-12-04-hubspot-adds-chatgpt-ads-integration-and-expands-chatgpt-con"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "rox",
-  "type": "site",
-  "summary": "Revenue Bench (Dec 3, with Snorkel AI): 49 models on 36 sales tasks; top models average about 85-91% on steps but fully complete only about 30% of tasks, close to zero on RevOps and SDR work. Launches Rox Research.",
-  "source": "https://www.prnewswire.com/news-releases/leading-ai-agents-fully-complete-fewer-than-a-third-of-sales-tasks-new-rox-revenue-agent-benchmark-finds-302957291.html"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Download your data article updated (Dec 3-4), still Dec 20, 2026, now says privacy settings govern email inclusion until then; Export connections article still unchanged (\"2 years ago\"). 16 days to go.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a1339364"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "lusha",
-  "type": "api",
-  "summary": "API v2.23.0 (Dec 1): keyContacts on company enrichment.",
-  "source": "https://docs.lusha.com/changelog/overview"
- },
- {
-  "date": "2026-12-04",
-  "competitor": "clay",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 2 to Dec 4): Clay 66 to 62; ZoomInfo 91 to 92; Gong 77 to 76; Salesloft 20 to 19; others unchanged.",
-  "source": "https://jobs.ashbyhq.com/claylabs"
- },
- {
-  "date": "2026-12-07",
-  "competitor": "hubspot",
-  "type": "pricing",
-  "summary": "Inbound Agent public beta (Dec 1), now listed as \"Inbound Agent BETA\" on the Sales Hub pricing table (Starter and above, all hubs): qualifies website visitors with CRM context and books meetings; outcome-priced at 1,000 HubSpot Credits per qualified lead, 100 per partially qualified, disqualified free; 14-day free access. A Dec 7 analysis of HubSpot's credit supplement says other agent rates are flat with no volume tier.",
-  "source": "https://community.hubspot.com/t/inbound-agent-is-now-in-public-beta/166309"
- },
- {
-  "date": "2026-12-07",
-  "competitor": "salesforce",
-  "type": "api",
-  "summary": "Headless Toolkit help article (Dec 3): standard system integrations and non-agent API calls remain unchanged; every API request by a registered third-party agent (direct or MCP) is a metered Agent Action, billed to the customer's org, not to ISVs; Salesforce MCP Server use requires registration regardless of contract date; GA MCP servers released before Dec 2026 retire Dec 2027; orgs need a Flex Credit SKU (Foundations $0). Registration GA Dec 8.",
-  "source": "https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1"
- },
- {
-  "date": "2026-12-07",
-  "competitor": "monaco",
-  "type": "site",
-  "summary": "Blog ranking \"Best Account-Based Prospecting Tools\" (Dec 7): Monaco, Clay, Apollo, ZoomInfo, HubSpot, Salesforce; LinkedIn and Sales Navigator not included. Monaco's signals include common investors, job postings, tech stack and website visitors.",
-  "source": "https://www.monaco.com/blog/best-account-based-prospecting-tools"
- },
- {
-  "date": "2026-12-07",
-  "competitor": "outreach",
-  "type": "launch",
-  "summary": "Outreach now live on the ServiceNow Store: sequence prospects and complete email and call tasks inside ServiceNow CRM with synced data (Dec 7, per a LinkedIn announcement reported by WeekCRM).",
-  "source": "https://www.weekcrm.com/news/2026-12-07-outreach-launches-on-the-servicenow-store"
- },
- {
-  "date": "2026-12-07",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note) while Download your data states Dec 20, 2026. 13 days to go.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-07",
-  "competitor": "clay",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 4 to Dec 7): Clay 62 to 61; ZoomInfo 92 to 91; Gong 76 to 77; Salesloft 19 to 18; others unchanged.",
-  "source": "https://jobs.ashbyhq.com/claylabs"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "salesforce",
-  "type": "launch",
-  "summary": "Geminiforce with Google Cloud (Dec 9): Salesforce in Gemini plugin (beta) lets sellers create customer briefs, pitch decks and follow-ups from live Salesforce data in Google Workspace, with prebuilt sales skills; every Salesforce update approved before saving. Slack in Gemini today, Gemini in Slack coming soon, Tableau in Gemini available. KPMG design partner (20+ use cases incl. relationship intelligence).",
-  "source": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "Plugin for Google Cloud's Gemini agent via GTM.ai (Dec 9): interactive ZoomInfo views inside Gemini; seven workflows incl. daily meeting/account-signal brief, ICP list builder and Scoops/intent view; per-user ZoomInfo sign-in; available to mutual customers.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-launches-plugin-for-gemini-agent"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "clay",
-  "type": "pricing",
-  "summary": "New Flex plan (Dec 8): $50/mo billed monthly, 500 data credits + 3,000 actions, all marketplace providers, Claygent and global agent, Sequencer up to 1,000 leads/mo, Workflows, CLI/API/MCP; top-ups at a 30% premium. Pricing page rebuilt (Individuals & Small Teams / Growth Stage & Enterprises); Launch adds unlimited search and job-change/intent signals; Growth adds website de-anonymization.",
-  "source": "https://www.clay.com/blog/introducing-flex"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "Wells Fargo TMT Summit (Dec 8): ACV mix moving from about two-thirds seats toward 50/50 seat vs non-seat; pricing spans seat plans, fixed non-seat and pre-committed consumption; GTM One incentives incl. unlimited seats; new-surface credit consumption up 100%+ Q/Q in Q3; upmarket 77% of business. \"Paid for once\" 8/8 loads; credit rates unpublished.",
-  "source": "https://quartr.com/events/zoominfo-technologies-inc-zi-10th-annual-wells-fargo-tmt-summit_3ezQ9G9M"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "outreach",
-  "type": "launch",
-  "summary": "AI ARR up 545% Y/Y in Q3 (51% Q/Q); monthly MCP credit usage up 22x Aug to Nov; 60+ MCP tools and 26 connectors; MCP server in Claude, ChatGPT, Codex, Bedrock, Copilot, Gemini and Agentforce (Dec 9).",
-  "source": "https://www.outreach.ai/company/newsroom/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "salesloft",
-  "type": "api",
-  "summary": "Enhanced ChatGPT plugin (Dec 8): deal, buying-group and conversation side panel in ChatGPT (Business/Enterprise + entitlement); MCP write-back (create cadences, add contacts) targeted for December early access.",
-  "source": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "salesforce",
-  "type": "api",
-  "summary": "Agent registration, Headless Toolkit app and Salesforce MCP Server GA in Dec 8 release notes; metering after 30 days' notice. Hunter \"Now in pilot. Beta coming Q1 2027\" (X, Dec 9). AI Skills in Coworker GA (Dec 8); scheduled tasks not yet shipped.",
-  "source": "https://help.salesforce.com/s/articleView?id=release-notes.rn_salesforce_hosted_mcp.htm&language=en&release=264&type=5"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "hubspot",
-  "type": "api",
-  "summary": "\"12 Days of HubSpot Headless\" (from Dec 7): Day 3 (Dec 9) lets admins configure HubSpot (custom properties, objects, pipelines) via the MCP connector from Claude or ChatGPT; Refounding Day 26 on MCP tools at scale.",
-  "source": "https://x.com/dharmesh/status/2130701862437351605"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "actively",
-  "type": "site",
-  "summary": "SalesBench (Dec 8): 275 sales tasks, 28 models; no model above 56% vs expert sellers, newer models often worse, models score 4% at identifying what a stakeholder stands to gain or lose.",
-  "source": "https://www.actively.ai/blog/salesbench-newer-ai-models-worse-at-sales"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "monaco",
-  "type": "pricing",
-  "summary": "Pricing explainer (Dec 7): $10,000 upfront for 1,000,000 credits, then usage-based, no seat or platform fees, compared against per-seat HubSpot/Salesforce. Lead-scoring tools ranking (Monaco, HubSpot, Salesforce, Clay, ZoomInfo) without LinkedIn.",
-  "source": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "lusha",
-  "type": "pricing",
-  "summary": "Plan table adds Website Visitors (Pro and up) and Waterfall enrichment (Starter and up); API v2.25.0 (Dec 9) adds suggested ICPs in the Lusha MCP.",
-  "source": "https://www.lusha.com/pricing/"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "usergems",
-  "type": "pricing",
-  "summary": "Pricing page drops the last \"Results guaranteed -- Money back\" line.",
-  "source": "https://www.usergems.com/pricing"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 11 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-09",
-  "competitor": "cognism",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 7 to Dec 9): Cognism 14 to 8; ZoomInfo 91 to 85; Gong 77 to 76; Actively 19 to 18; Monaco 18 to 19; others unchanged.",
-  "source": "https://boards-api.greenhouse.io/v1/boards/cognism/jobs"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "GTM.ai pricing rebuilt: new Teams plan \"Starting at $3K per year\" (sales-led) with unlimited users, every capability, Chorus, mobile numbers, pay once per record for 12 months; pay as you go now capped at 10 users; credits renamed ZoomInfo/Workflow; published per-credit rates ($0.38 data, $0.05 AI) removed; new FAQ vs Clay (\"one credit pool, no seats\").",
-  "source": "https://gtm.ai/pricing"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "zoominfo",
-  "type": "launch",
-  "summary": "Acquired Lavender (Dec 10), AI email coach/agent built on 2B+ emails; not a separate SKU, folded into GTM Context Graph, GTM One and GTM.ai; terms undisclosed; third AI deal since September.",
-  "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-lavender"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "Barclays (Dec 10): GTM One GA, Q4 new business leads with it; won't force customers off seats, over-seated customers can move to consumption credits; MCP/API consumption +100% Q/Q mostly on existing entitlements, monetized at renewal in 6-9 months; aims to be \"the context and data plugin for wherever that work gets done\".",
-  "source": "https://www.investing.com/news/transcripts/zoominfo-at-barclays-tech-conference-gtm-one-takes-center-stage-93CH-5080202"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "seamless",
-  "type": "site",
-  "summary": "Homepage relaunched: \"The World's Best Go-To-Market Data\", \"NEW Seamless MCP server\", \"1.4B+ verified emails and 448M+ phone numbers, researched live, for your GTM team and agents\" (was 1.8B+/414M+); Claude and ChatGPT apps in menu. X (Dec 11): reverse lookup from a LinkedIn URL.",
-  "source": "https://seamless.ai/"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "hubspot",
-  "type": "api",
-  "summary": "12 Days of HubSpot Headless: Day 4 (Dec 10) native HubSpot reports built inside Claude; Day 5 (Dec 11) data cleanup in Claude written back to HubSpot.",
-  "source": "https://x.com/dharmesh/status/2131126666768310706"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "monaco",
-  "type": "site",
-  "summary": "Homepage repositioned from \"The first revenue engine for startups\" to \"The AI revenue platform\": \"AI makes legacy CRM obsolete. Monaco is what replaces it.\"",
-  "source": "https://www.monaco.com"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "apollo",
-  "type": "site",
-  "summary": "Awards release (Dec 10): 5M+ users (doubled Y/Y), 600K companies; Ramp Dec data: fastest-growing sales data provider, top choice for first-time buyers.",
-  "source": "https://www.prnewswire.com/news-releases/apollo-named-to-incs-best-in-business-and-ranks-in-top-100-of-deloitte-technology-fast-500-302962684.html"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 9 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-11",
-  "competitor": "gong",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 9 to Dec 11): Clay 61 to 58; Gong 76 to 69; Cognism 8 to 6; Salesloft 18 to 17; ZoomInfo 85 to 86; others unchanged.",
-  "source": "https://boards-api.greenhouse.io/v1/boards/gongio/jobs"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "hubspot",
-  "type": "api",
-  "summary": "12 Days of HubSpot Headless Days 6-8: audit logs readable via MCP from Claude/ChatGPT (Dec 12); campaigns built, launched and tracked from Claude, with engaged-but-unbooked contacts queued for sales follow-up (Dec 13); marketing emails created from a prompt (Dec 14). No new pricing.",
-  "source": "https://x.com/dharmesh/status/2132153909795774800"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "salesforce",
-  "type": "ai",
-  "summary": "Salesforce in Claude: help pages say the beta is \"no longer taking new customers while we prepare for general availability\"; no GA announcement on the Dec 14 target; requires Enterprise+ and a direct Anthropic subscription; Trailblazer session Dec 15 10 AM ET.",
-  "source": "https://help.salesforce.com/s/articleView?id=platform.set_up_salesforce_in_claude.htm&language=en&type=5"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "Homepage hero now \"Accurate data and signals, enriched with your business context, wherever your team and agents work.\" API/MCP v2.26.0 (Dec 11) adds open-jobs filters (department, seniority, location, total) to company prospecting.",
-  "source": "https://www.lusha.com/"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "monaco",
-  "type": "site",
-  "summary": "Blog (Dec 12): agents read HubSpot or Salesforce via read-only key and propose a full migration plan in under an hour; data loads in under an hour after approval.",
-  "source": "https://www.monaco.com/blog/replacing-your-crm"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "zoominfo",
-  "type": "site",
-  "summary": "X (Dec 14): \"Written ZoomInfo off as the grandad of GTM? Come see GTM One live\" - weekday demos to Dec 18, Henry Schuck at the final session.",
-  "source": "https://x.com/ZoomInfo/status/2132473700213489846"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 6 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-14",
-  "competitor": "zoominfo",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 11 to Dec 14): ZoomInfo 86 to 82; Clay 58 to 57; Actively 18 to 19; Cognism 6 to 7; Salesloft 17 to 18; others unchanged.",
-  "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "salesforce",
-  "type": "ai",
-  "summary": "Salesforce in Claude GA (Dec 15) on Claude Team and Enterprise: adds Marketing, Revenue and Commerce skills to the 37 sales skills; Agent Identity, Agent Tracing (beta), artifact templates on AgentExchange; agent capacity included in existing editions (\"no separate access fee\"), Max for more. Legora: >50% of opportunities created/updated in Claude.",
-  "source": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "Pricing page splits Teams into Starter (from $3K/yr) and new Pro (from $10K/yr, \"enough credits for basic CRM enrichment\", discounted credit pricing) plus Enterprise; unmetered option now says \"Workflow credits are included and stay metered\" (was \"No meter on day-to-day work\"). Credit counts/rates still unpublished.",
-  "source": "https://www.zoominfo.com/pricing"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "zoominfo",
-  "type": "ai",
-  "summary": "GTM.ai releases (Dec 15): ZoomInfo MCP Server in Databricks Marketplace; data release adds ~1.95M mobiles, 203K emails, 442K net-new contacts weighted to India, UK, Brazil, Netherlands, Australia.",
-  "source": "https://gtm.ai/releases"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "hubspot",
-  "type": "ai",
-  "summary": "12 Days of Headless Day 9 (Dec 15): intent signals in Claude/ChatGPT - hiring, fundraising and engagement signals, segments of recently hiring companies, lookalike accounts across the book. Day 10 (Dec 16): HubSpot via agents on laptop, CarPlay, Ray-Ban glasses. No pricing.",
-  "source": "https://x.com/dharmesh/status/2132891580960788500"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "lusha",
-  "type": "ai",
-  "summary": "API/MCP v2.28.0 (Dec 16): saved and recent searches in MCP (saved_searches_list free; saved_search_run uses prospecting credits); zero-result searches suggest up to 3 saved searches.",
-  "source": "https://docs.lusha.com/changelog/overview"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "rox",
-  "type": "ai",
-  "summary": "Release notes (Dec 16): Rox Apps - custom interactive apps built from Rox Chat on live revenue data with agent actions - now available to all enterprise customers.",
-  "source": "https://docs.rox.com/release-notes/weekly-release"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "monaco",
-  "type": "site",
-  "summary": "Homepage hero \"Agents work. You close.\" -> \"Agents work. You grow.\"; \"Run your outreach\" -> \"Run your demand gen\".",
-  "source": "https://www.monaco.com"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 4 days to go. Sales Navigator still not listed in Gemini, ChatGPT, Claude or Copilot.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-16",
-  "competitor": "zoominfo",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 14 to Dec 16): ZoomInfo 82 to 78; Gong 69 to 66; Clay 57 to 55; Actively 19 to 21; Cognism 7 to 8; Rox 41 to 42; Monaco 19 to 18; others unchanged.",
-  "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "rox",
-  "type": "ai",
-  "summary": "Long-horizon Revenue Agent (early access) added to Dec 16 release notes after the Dec 16 snapshot: takes a revenue target and works toward it over days, weeks and months with persistent memory; plus Forecasting (deal health, evidence, scenarios). CEO (Dec 17): \"Rox can now be your entire Agentic CRM\", pitches migrating off Salesforce. No pricing.",
-  "source": "https://www.rox.com/docs/release-notes/release-notes"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "hubspot",
-  "type": "ai",
-  "summary": "12 Days of Headless Day 11 (Dec 17): ChatGPT ad campaigns, landing pages and ebooks created from ChatGPT; ad account performance via MCP. Day 12 (Dec 18): set up and launch a sequence from the agent, with enrollment checks and confirmation before send. No pricing. Inbound Agent pricing unchanged.",
-  "source": "https://x.com/TarahoneyAdham/status/2133927479886713091"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 2 days to go. Vendor reactions: Kimono opened its beta early citing the export change; outbound PSAs urge downloading before Dec 20. Sales Navigator still not listed in Gemini, ChatGPT, Claude or Copilot.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "seamless",
-  "type": "site",
-  "summary": "Homepage A/B test (experiment #884, hidden by default): variant adds \"Install in Claude / Codex / Cursor\" buttons that open the assistant with a setup prompt; \"Seamless agent\" finds, verifies and launches campaigns, \"free on every plan\"; panel shows \"Connection request pending. Sent 3 weeks ago.\"",
-  "source": "https://seamless.ai/"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "apollo",
-  "type": "ai",
-  "summary": "Launch partner for Anthropic \"Sign in with Claude\" (beta, Dec 16): users sign up for or connect the Apollo plugin with their Claude account. HubSpot listed as coming soon.",
-  "source": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "lusha",
-  "type": "site",
-  "summary": "\"AI recommendations\" renamed \"Top Leads\" (ranked list daily), now included on Free and Starter (previously not included); pricing FAQ: Pro includes 2 seats, grows to 10; Premium includes 5, grows to 25. Dec 18 guide \"How to use Lusha in ChatGPT\" (every plan incl. Free).",
-  "source": "https://www.lusha.com/pricing/"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "zoominfo",
-  "type": "pricing",
-  "summary": "Pricing page adds \"Looking for SalesOS?\" card: SalesOS \"Now part of\" GTM One. Starter $3K / Pro $10K unchanged; credit counts unpublished; gtm.ai/pricing still says Teams. Demo a Day finale with Henry Schuck Dec 18 10 AM PT, no announcements yet.",
-  "source": "https://www.zoominfo.com/pricing"
- },
- {
-  "date": "2026-12-18",
-  "competitor": "rox",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 16 to Dec 18): Rox 42 to 44 (two Strategic AEs); Clay 55 to 54; Salesloft 18 to 17; UserGems 4 to 5; ZoomInfo 78 to 78 (7 added, 7 removed incl. SDR and demand-gen roles); others unchanged.",
-  "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
- },
- {
-  "date": "2026-12-21",
-  "competitor": "hubspot",
-  "type": "ai",
-  "summary": "12 Days of Headless bonus Day 13 (Dec 21): HubSpot Workflows support in Claude via MCP (coming soon to all agents). Analyze, create, edit and troubleshoot workflows in natural language with UI-mirrored permissions, Claude-specific admin controls, and confirmation before publish. No separate pricing.",
-  "source": "https://x.com/dharmesh/status/2135058569900765196"
- },
- {
-  "date": "2026-12-21",
-  "competitor": "zoominfo",
-  "type": "site",
-  "summary": "Shutting down standalone Lavender AI Email Coach on Dec 31, 2026 (three weeks after Dec 10 acquisition); lavender.ai confirms coach and help articles retire Dec 31. Demo a Day finale with Henry Schuck now gated on demand; Starter $3K / Pro $10K credit counts still unpublished and gtm.ai/pricing still lists Teams.",
-  "source": "https://www.lavender.ai"
- },
- {
-  "date": "2026-12-21",
-  "competitor": "us",
-  "type": "site",
-  "summary": "Connections-export change went live Sunday Dec 20 (sellers on X confirm emails, companies and job titles are removed, leaving name, profile URL and connection date). Export connections help article (a566336) still says \"Last updated: 2 years ago\" with no Dec 20 note; Download your data (a1339364) still uses future tense.",
-  "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
- },
- {
-  "date": "2026-12-21",
-  "competitor": "salesforce",
-  "type": "pricing",
-  "summary": "Agentforce pricing page adds Coworker ($50/user/mo), Max Edition ($550/user/mo), Agentforce Industries add-ons ($175/user/mo) and Agentforce add-ons ($150/user/mo) to the comparison table plus a currency-picker Coworker card. Highlighted BACA Systems using Salesforce in Claude across 1,400+ custom objects.",
-  "source": "https://www.salesforce.com/agentforce/pricing/"
- },
- {
-  "date": "2026-12-21",
-  "competitor": "rox",
-  "type": "jobs",
-  "summary": "Jobs (raw posting counts, Dec 18 to Dec 21): Rox 44 to 48 (+4 Enterprise AEs in SF, NY, Denver, Austin); Clay 54 to 55; Actively 21 to 22; Salesloft 17 to 18; Gong 66 to 65 (+1 Sr AI Backend Engineer, -2); ZoomInfo 78 to 78 (+2/-2); others unchanged.",
-  "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
- }
+  {
+    "date": "2026-10-18",
+    "competitor": "us",
+    "type": "baseline",
+    "summary": "First seen: LinkedIn Sales Navigator (Sales intelligence (our product); pricing seat; AI Assistive; MCP unverified)",
+    "source": "https://scommunity.linkedin.com/product-release-announcements-107/your-sales-navigator-september-2026-release-is-here-it-works-where-you-work-9163"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "apollo",
+    "type": "baseline",
+    "summary": "First seen: Apollo.io (Data + engagement; pricing seat; AI Agentic; MCP yes)",
+    "source": "https://www.apollo.io/newsroom/announcements/apollo-delivers-gtm-outbound-execution-to-claude"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "zoominfo",
+    "type": "baseline",
+    "summary": "First seen: ZoomInfo (Data incumbent; pricing quote; AI Agentic; MCP yes)",
+    "source": "https://ir.zoominfo.com/news-releases/news-release-details/zoominfo-launches-gtmai-headless-gtm-context-layer-ground-every/"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "cognism",
+    "type": "baseline",
+    "summary": "First seen: Cognism (Data incumbent; pricing quote; AI AI features; MCP yes)",
+    "source": "https://www.cognism.com/changelog"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "clay",
+    "type": "baseline",
+    "summary": "First seen: Clay (GTM data orchestration; pricing credits; AI Agentic; MCP yes)",
+    "source": "https://www.clay.com/blog/sculpt-2026-recap"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "rox",
+    "type": "baseline",
+    "summary": "First seen: Rox (Agent-native revenue platform; pricing per-result; AI Agent-native; MCP unknown)",
+    "source": "https://www.rox.com/articles/revenue-on-autopilot"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "actively",
+    "type": "baseline",
+    "summary": "First seen: Actively (Agent-native revenue platform; pricing quote; AI Agent-native; MCP yes)",
+    "source": "https://www.businesswire.com/news/home/20260428810008/en/Actively-Raises-%2445M-Series-B-to-Scale-Intelligence-Led-Revenue-Platform"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "monaco",
+    "type": "baseline",
+    "summary": "First seen: Monaco (AI-native CRM; pricing credits; AI Agent-native; MCP unknown)",
+    "source": "https://www.globenewswire.com/news-release/2026/02/11/3236493/0/en/monaco-launches-ai-native-sales-platform-to-accelerate-revenue-growth-for-startups.html"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "salesforce",
+    "type": "baseline",
+    "summary": "First seen: Salesforce (CRM with agents; pricing credits; AI Agentic; MCP yes (Claudeforce beta))",
+    "source": "https://www.salesforce.com/news/stories/agentforce-sales-announcement/"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "hubspot",
+    "type": "baseline",
+    "summary": "First seen: HubSpot (CRM with agents; pricing per-result; AI Agentic; MCP unknown)",
+    "source": "https://www.hubspot.com/company-news/spring-2026-spotlight"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "commonroom",
+    "type": "baseline",
+    "summary": "First seen: Common Room (Zoom) (Signals / buyer intelligence; pricing credits; AI Agentic; MCP yes)",
+    "source": "https://www.zoom.com/en/blog/zoom-to-acquire-common-room/"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "usergems",
+    "type": "baseline",
+    "summary": "First seen: UserGems (Signals / buyer intelligence; pricing credits; AI Agentic; MCP yes)",
+    "source": "https://www.usergems.com/news/usergems-launches-mcp-ai"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "unify",
+    "type": "baseline",
+    "summary": "First seen: Unify (Signals / outbound agents; pricing seat; AI Agentic; MCP unknown)",
+    "source": "https://www.cleanlist.ai/blog/2026-08-02-b2b-data-tool-acquisitions-and-shutdowns-2026"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "outreach",
+    "type": "baseline",
+    "summary": "First seen: Outreach (Engagement suite; pricing quote; AI Agentic; MCP yes)",
+    "source": "https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "salesloft",
+    "type": "baseline",
+    "summary": "First seen: Salesloft (+Clari) (Engagement suite; pricing quote; AI AI features; MCP unknown)",
+    "source": "https://www.salesloft.com/company/newsroom/clari-salesloft-merger"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "gong",
+    "type": "baseline",
+    "summary": "First seen: Gong (Revenue intelligence; pricing quote; AI Agentic; MCP yes)",
+    "source": "https://www.gong.io/press/gong-launches-mission-big-dipper-revenue-harness"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "lusha",
+    "type": "baseline",
+    "summary": "First seen: Lusha (Contact data; pricing credits; AI AI features; MCP yes)",
+    "source": "https://www.lusha.com/blog/introducing-lusha-in-claude/"
+  },
+  {
+    "date": "2026-10-18",
+    "competitor": "seamless",
+    "type": "baseline",
+    "summary": "First seen: Seamless.AI (Contact data; pricing credits; AI AI features; MCP yes)",
+    "source": "https://www.prweb.com/releases/seamlessais-new-mcp-server-takes-you-from-prompt-to-closed-won-deal-302839077.html"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "lusha",
+    "type": "ai",
+    "summary": "Deep Intelligence shipped as one product on Oct 19: daily ranked accounts and contacts with fit score and dated signal, Buying Group (beta), Website Visits (beta, company-level, Pro+), all also via API and MCP. Daily list included in plans; Buying Group reveals use credits.",
+    "source": "https://www.lusha.com/blog/deep-intelligence-who-to-call-today/"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "Named a flagship data partner for Salesforce's Hunter outbound agent (Oct 15): data 'built into Hunter' with no separate login. Also an n8n GTM.AI node (Oct 12) and the Workbounce knowledge layer (Oct 14).",
+    "source": "https://ir.zoominfo.com/news-releases/news-release-details/zoominfo-named-flagship-data-partner-hunter-salesforces-new/"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "hubspot",
+    "type": "pricing",
+    "summary": "AI spend controls (Oct 15): default credit cap up to 50% above monthly credits, self-serve seat-to-credit swaps mid-contract, credit packs or Pay-as-You-Go. Prospecting Agent stays at $1 per recommended lead.",
+    "source": "https://www.hubspot.com/company-news/flexible-pricing"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "gong",
+    "type": "ai",
+    "summary": "Gong Enrich (Sep 30, Celebrate '26): native enrichment with launch partners Apollo, LeadIQ, Lusha, ZoomInfo and others; LinkedIn not listed. Also Agent Builder and Deep Mode.",
+    "source": "https://www.gong.io/press/new-revenue-ai-innovation-celebrate-26"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "apollo",
+    "type": "x",
+    "summary": "Promoted the Messaging OS beta on X (Oct 19): 'uses buying signals to help decide who to reach, when, and on which channel'. Still a waitlist.",
+    "source": "https://x.com/useapolloio/status/2112186733169405990"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "unify",
+    "type": "mail",
+    "summary": "Onboarding email (Oct 18) gives a sample prompt that verifies attendee titles 'using LinkedIn and verified website confirmation'.",
+    "source": "https://www.unifygtm.com"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "rox",
+    "type": "changelog",
+    "summary": "Release notes list an Oct 21 entry: Value App (sourced pipeline, estimated seller time saved), with Agents split into Automations and Outbound. Oct 14: workflow suggestions learned from repeated chat requests.",
+    "source": "https://docs.rox.com/development/release-notes/release-notes"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "outreach",
+    "type": "changelog",
+    "summary": "October release (rolling out Oct 8 to 27): Org Context that grounds every agent, Omni in Slack channels, Revenue Agent reporting (Amplify package).",
+    "source": "https://support.outreach.io/support/solutions/articles/159000436109-outreach-product-release-notes-october-2026"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "usergems",
+    "type": "site",
+    "summary": "Homepage case-study block now leads with MCP use: 'How Planful runs ABM from Claude with the UserGems MCP'. Pricing page unchanged.",
+    "source": "https://www.usergems.com/"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "zoominfo",
+    "type": "jobs",
+    "summary": "Open roles 105 to 104 (Greenhouse). New: Manager, GTM Customer Success; Senior GTM Enablement Manager. No new AI titles.",
+    "source": "https://www.zoominfo.com/careers"
+  },
+  {
+    "date": "2026-10-19",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged (plans page updated Sep 27, 2026). No public MCP.",
+    "source": "https://business.linkedin.com/sales-solutions/compare-plans"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "lusha",
+    "type": "ai",
+    "summary": "Published its MCP tools reference (Oct 16, first seen Oct 21): 50 tools, MCP on every plan including free; 1 credit per email, 5 per phone, 1 per search call of 1 to 25 results; CRM export up to 150 records per run to Salesforce and 100 to HubSpot. Enrichment accepts a LinkedIn URL. Cannot send or sequence.",
+    "source": "https://www.lusha.com/blog/usha-mcp-tools/"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "salesforce",
+    "type": "pricing",
+    "summary": "Agentforce pricing page adds Agentforce Coworker as a standalone SKU at $50 per user per month, all Coworker searches included, 30 MB indexing per user per month (not on the page Oct 19). Help docs cap seat-based use at 30 LLM calls per minute per user.",
+    "source": "https://www.salesforce.com/agentforce/pricing/"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "rox",
+    "type": "ai",
+    "summary": "Research post (Oct 12, first seen Oct 21) on its Autonomous Outbound Worker: an in-house reward model that scores cold emails, which Rox says agrees with SDR edits 80% of the time vs under 50% for GPT and Claude. Test set: 510 replies on 33,933 sends (1.5%).",
+    "source": "https://www.rox.com/articles/the-outbound-reward-model"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "gong",
+    "type": "jobs",
+    "summary": "Open roles 99 to 91 (Greenhouse). Seven titles removed, including DevOps, SRE, frontend and support; none added.",
+    "source": "https://job-boards.greenhouse.io/gongio"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "seamless",
+    "type": "x",
+    "summary": "Posted on X (Oct 21) that it has '40+ open roles across sales, legal, recruiting and marketing', all remote in the U.S.",
+    "source": "https://x.com/SeamlessAI/status/2112937052882743548"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "unify",
+    "type": "jobs",
+    "summary": "Open roles 10 to 11 (Ashby). New: Applied AI Engineer.",
+    "source": "https://jobs.ashbyhq.com/unify"
+  },
+  {
+    "date": "2026-10-21",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "Native integration with Exa (Oct 23) through GTM.AI: ZoomInfo company and contact data inside Exa agent workflows via Exa Connect, plus GTM.AI API and MCP access for builders. For mutual customers; no per-call price published.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-exa-native-integration"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "outreach",
+    "type": "site",
+    "summary": "Homepage headline changed to 'Stop renting software. Start hiring AI agents.' with 90% / 45% / 50% customer-story stats; the agentic carousel naming Outreach MCP, Omni and Agent Studio came off the homepage.",
+    "source": "https://www.outreach.ai"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "clay",
+    "type": "launch",
+    "summary": "Product roundup dated Oct 19 (first seen Oct 23): Metro Area Search across 151 countries, Signals to Workflows, Write to Audiences upsert, SCIM provisioning (beta).",
+    "source": "https://www.clay.com/changelog"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage copy: visitor product relabeled 'See companies visiting your site' (was 'See who's visiting your site'); new section 'The same verified answer, whether it's you asking or your AI'; '26 buying signals refreshed weekly' became '26 buying signal types'.",
+    "source": "https://www.lusha.com/"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "rox",
+    "type": "x",
+    "summary": "Posted an essay on 'RSI', revenue agents that improve with use (Oct 22); new homepage testimonial from a Director of GTM Engineering.",
+    "source": "https://x.com/rox_ai/status/2113392255302299712"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "zoominfo",
+    "type": "jobs",
+    "summary": "Open roles 105 to 100 (Greenhouse); four titles closed, none added.",
+    "source": "https://job-boards.greenhouse.io/zoominfo"
+  },
+  {
+    "date": "2026-10-23",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-10-26",
+    "competitor": "lusha",
+    "type": "launch",
+    "summary": "New \"Buying group mapping\" page (published Oct 25): signer, champion and daily user per account, scored, in the app, the API (25 companies per call) and Claude/ChatGPT, at one credit per contact.",
+    "source": "https://www.lusha.com/buying-group-mapping/"
+  },
+  {
+    "date": "2026-10-26",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage states signal refresh rates (most weekly, IT spend and website traffic monthly) and drops a \"90%\" phone-accuracy testimonial.",
+    "source": "https://www.lusha.com/"
+  },
+  {
+    "date": "2026-10-26",
+    "competitor": "rox",
+    "type": "changelog",
+    "summary": "Release notes: Rox Dialer 2.0 with power dialing, call logging, recordings, transcripts and AI summaries.",
+    "source": "https://docs.rox.com/development/release-notes/release-notes"
+  },
+  {
+    "date": "2026-10-26",
+    "competitor": "salesforce",
+    "type": "x",
+    "summary": "X post frames agent value as \"Agentic Work Units\", not tokens. Pricing unchanged.",
+    "source": "https://x.com/salesforce/status/2113681783954829371"
+  },
+  {
+    "date": "2026-10-26",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: no Sales Navigator release since Sep 22. Core $119.99/mo and Advanced $159.99/mo list prices unchanged. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "apollo",
+    "type": "ai",
+    "summary": "New \"Apollo for Builders\" page: Apollo's own agent callable from Claude, ChatGPT, Cursor or any MCP/API client \"on every plan\"; handing a job is free, actions cost credits, the agent itself needs a paid plan.",
+    "source": "https://www.apollo.io/builders"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "ZoomInfo MCP (14 tools) and API launched inside Snowflake CoWork and Cortex Agents (Oct 30); bulk enrichment up to 10,000 records per request. Requires a ZoomInfo subscription.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-mcp-api-launch-snowflake"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "Homepage swaps \"Trusted by 35,000+ fast-growing companies\" for \"The GTM data layer trusted by over half the Fortune 500\".",
+    "source": "https://www.zoominfo.com/"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "rox",
+    "type": "pricing",
+    "summary": "Pricing cards drop the monthly Agent Action allotments (10,000 and 15,000), add \"starts at\", and a plan comparison table appears; MCP support shows dashes on Individual and Teams.",
+    "source": "https://www.rox.com/pricing"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage rewritten around ICP scoring and CRM history; buying-signal types go from 26 to 30.",
+    "source": "https://www.lusha.com/"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "unify",
+    "type": "launch",
+    "summary": "Unify Dialer launched (Oct 28): power dialing with research and \"a reason to call\"; Power Dialer on the Business plan.",
+    "source": "https://www.unifygtm.com/dialer"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "salesforce",
+    "type": "x",
+    "summary": "Teases \"Agentforce Coworker\" with live demos on Nov 4; Hunter page retitled \"Your New Sales Agent\".",
+    "source": "https://x.com/salesforce/status/2115836199990350269"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "seamless",
+    "type": "x",
+    "summary": "Promotes a \"new Buyer Intent feature\" on X (Oct 27); not yet verified on its site.",
+    "source": "https://x.com/SeamlessAI/status/2115167923585048979"
+  },
+  {
+    "date": "2026-11-02",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Oct 26. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "ZoomInfo MCP connector launched in Notion AI through GTM.AI (Nov 3), its fifth agent surface since Oct 15. Works on \"any ZoomInfo plan\" if the Notion workspace is Business or Enterprise; \"some advanced tools require additional entitlements or credits.\"",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-launches-mcp-integration-notion"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "salesforce",
+    "type": "launch",
+    "summary": "Agentforce Coworker expansion (Nov 4): \"More than 185,000 users\", usage up 21x in three months; new Microsoft Teams surface, Google Workspace and Microsoft 365 connections, iOS/Mac/Windows apps; \"A new $50 per-user, per-month option\"; scheduled tasks from December.",
+    "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "clay",
+    "type": "changelog",
+    "summary": "Changelog (Nov 2): Workflow Credit Limits (\"Cap credit spend on individual workflows\"), MCP Client Allowlisting by domain, Audiences hard delete via API; Auto-mode for Claygent (Oct 27).",
+    "source": "https://www.clay.com/changelog"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "clay",
+    "type": "x",
+    "summary": "Clay's own test on X (Nov 3): its native Account Agent vs a general-purpose agent on Salesforce + Gong over MCP, \"6.4x fewer input tokens. Answered 2.6x faster.\" Vendor-run test.",
+    "source": "https://x.com/clay/status/2117686387331772591"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "seamless",
+    "type": "site",
+    "summary": "Buyer Intent verified on site (listed in the menu since at least Oct 26): third-party co-op intent, \"nearly 4 million unique domains through 16.4 billion interactions each month across 5,000+ sites\"; custom pricing. CRO no longer listed on the leadership page.",
+    "source": "https://seamless.ai/products/buyer-intent-data"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage hero now reads \"Give your team and AI agents the GTM intelligence...\" and \"Rank accounts against your ICP\".",
+    "source": "https://www.lusha.com/"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "salesforce",
+    "type": "site",
+    "summary": "Agreed to acquire Cresta (Nov 2), voice agents and conversation intelligence for Service Cloud. Service, not prospecting.",
+    "source": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/"
+  },
+  {
+    "date": "2026-11-04",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 2. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-06",
+    "competitor": "salesforce",
+    "type": "launch",
+    "summary": "Koa Decisions: next HyperClassifier decision model for Agentforce routing; millisecond single-step decisions; multimodal (image/audio); planned flows/Apex/prompt templates/API.",
+    "source": "https://www.salesforce.com/news/stories/koa-decisions-salesforce-decision-models/"
+  },
+  {
+    "date": "2026-11-06",
+    "competitor": "clay",
+    "type": "launch",
+    "summary": "Open-sourced Paid Alumni Job Changers play: champion job-change as buying signal; Marketplace skill for Claude Code/Cursor; Salesforce + Gong Engage handoff.",
+    "source": "https://www.clay.com/blog/how-we-turn-a-champions-departure-into-a-buying-signal"
+  },
+  {
+    "date": "2026-11-06",
+    "competitor": "outreach",
+    "type": "site",
+    "summary": "AI Agent Cookbook / Agent Recipes page live in nav (Personalization, win-back, displace competition, churn, expansion recipes).",
+    "source": "https://www.outreach.ai/resources/recipes"
+  },
+  {
+    "date": "2026-11-06",
+    "competitor": "salesforce",
+    "type": "site",
+    "summary": "Agentforce Memory policy update (blog Nov 3): 1.8\u00d7 stated-fact recall, 2.2\u00d7 on facts that change; GA since September.",
+    "source": "https://www.salesforce.com/blog/agentforce-memory-update/"
+  },
+  {
+    "date": "2026-11-06",
+    "competitor": "hubspot",
+    "type": "x",
+    "summary": "Teased \"one more thing coming soon\" on X (Nov 5); product not named.",
+    "source": "https://x.com/HubSpot/status/2118357850854424877"
+  },
+  {
+    "date": "2026-11-06",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 4. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-09",
+    "competitor": "clay",
+    "type": "pricing",
+    "summary": "Data-warehouse connection (Snowflake, Fivetran, Postgres, Databricks, BigQuery) moved from Growth ($446/mo) to Enterprise only; Growth card dropped \"Auto-sync with data warehouse\". Prices unchanged.",
+    "source": "https://www.clay.com/pricing"
+  },
+  {
+    "date": "2026-11-09",
+    "competitor": "gong",
+    "type": "ai",
+    "summary": "Agent Builder explainer by VP Product: custom agents on Revenue Graph and Revenue Harness turn call-derived signals into actions; MCP extends Skills and agents. No price or GA date.",
+    "source": "https://www.gong.io/blog/gong-agent-builder-revenue-signals-action"
+  },
+  {
+    "date": "2026-11-09",
+    "competitor": "rox",
+    "type": "launch",
+    "summary": "Rox Browser Extension terms published (last updated Nov 8): capture from a webpage, query a third-party enrichment provider, write to connected CRM; sites not named.",
+    "source": "https://www.rox.com/legal/rox-browser-extension-terms-of-use"
+  },
+  {
+    "date": "2026-11-09",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Public \"What's new in Lusha\" releases page added to nav (18 entries, API/MCP filters; newest Oct 26 CRM AutoSync).",
+    "source": "https://www.lusha.com/releases/"
+  },
+  {
+    "date": "2026-11-09",
+    "competitor": "apollo",
+    "type": "x",
+    "summary": "X: TAM-sizing prompt for Apollo's AI assistant (Nov 9) and scheduled agents setup (Nov 7).",
+    "source": "https://x.com/useapolloio/status/2119828080810188972"
+  },
+  {
+    "date": "2026-11-09",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 6. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "GTM Context Graph product page (first seen; linked from homepage): graph of accounts, contacts, engagements, signals; exposed to agents \"through APIs and MCP\". X post same day pitches buying-committee mapping beyond org charts. No price.",
+    "source": "https://www.zoominfo.com/gtm-context-graph"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "actively",
+    "type": "launch",
+    "summary": "Zillow Rentals rolling out Actively agents after a 4-week pilot (Nov 10); Zillow building a \"Sales Hub\" on Actively APIs. Actively cites 80%+ approval and action rates.",
+    "source": "https://www.actively.ai/blog/actively-zillow-rentals-proactive-ai-agents"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "clay",
+    "type": "launch",
+    "summary": "Roundup week of Nov 2 (dated Nov 9): Definitive Healthcare integration, Workflow Templates, Salesforce proxy support, Audiences segment tags.",
+    "source": "https://www.clay.com/changelog"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "salesforce",
+    "type": "ai",
+    "summary": "ROI Report: Sales Cloud Agents (Nov 10), survey of 24 customers: agents save reps an average of six hours per week; 63% report more accurate CRM data.",
+    "source": "https://www.salesforce.com/news/stories/how-ai-agents-improve-crm-data-accuracy/"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "apollo",
+    "type": "x",
+    "summary": "X: video on building a sequence-ready audience with the Apollo MCP (Nov 11).",
+    "source": "https://x.com/useapolloio/status/2120504085304500285"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "unify",
+    "type": "site",
+    "summary": "Removed \"Compare\" nav links (vs Apollo, Clay, Outreach, Salesloft, others).",
+    "source": "https://www.unifygtm.com"
+  },
+  {
+    "date": "2026-11-11",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 9. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-13",
+    "competitor": "rox",
+    "type": "launch",
+    "summary": "$100M Series B at $1.3B valuation (Nov 11), co-led by General Catalyst and March Capital; Rox cites >700% NRR and plans a 5x US commercial team (Fortune).",
+    "source": "https://www.prnewswire.com/news-releases/rox-raises-100-million-series-b-at-1-3-billion-valuation-to-grow-revenue-for-the-global-2000--302936434.html"
+  },
+  {
+    "date": "2026-11-13",
+    "competitor": "rox",
+    "type": "ai",
+    "summary": "Databricks Ventures strategic investment (Nov 13): warehouse-native revenue agent on Unity Catalog; buyers can apply Rox spend to their Databricks commit.",
+    "source": "https://www.rox.com/articles/rox-announces-strategic-investment-from-databricks-ventures-as-part-of-100m-series-b-at-1.3b-valuation"
+  },
+  {
+    "date": "2026-11-13",
+    "competitor": "outreach",
+    "type": "changelog",
+    "summary": "November release (Nov 12 to Dec 8): 11 new MCP server tools (end-to-end sequence build, calls, Kaia scorecards, email/LinkedIn/SMS template search); MCP connectors accept org or personal API keys; Amplify add-on.",
+    "source": "https://support.outreach.io/support/solutions/articles/159000437513-outreach-product-release-notes-november-2026"
+  },
+  {
+    "date": "2026-11-13",
+    "competitor": "hubspot",
+    "type": "site",
+    "summary": "Leadership transition (Nov 12): co-founder Brian Halligan returns as CEO to lead a \"refounding\"; Yamini Rangan steps down; guidance reaffirmed.",
+    "source": "https://www.hubspot.com/company-news/leadership-transition"
+  },
+  {
+    "date": "2026-11-13",
+    "competitor": "usergems",
+    "type": "site",
+    "summary": "FAQ now says high-intent accounts surface \"within hours\" (was \"within days\"); Planful story retitled to ABM & events from Claude via UserGems MCP.",
+    "source": "https://www.usergems.com/"
+  },
+  {
+    "date": "2026-11-13",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 11. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-16",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "Homepage and pricing rewritten around \"Paid for once\": an exported or enriched record keeps updating free for 365 days (\"A contact you paid for in March reflects their July job change\"); API, MCP & CLI \"Priced on usage, not seats\"; warehouse delivery \"Contracted per dataset\". Still no list prices. New pages served to about half of loads (A/B test or staged rollout).",
+    "source": "https://www.zoominfo.com/pricing"
+  },
+  {
+    "date": "2026-11-16",
+    "competitor": "gong",
+    "type": "changelog",
+    "summary": "November release (first seen Nov 16): Enrich runs as an agent action; Apollo (own API key) and Firmable added as Enrich providers; to-do when a contact is \"no longer at the company\"; agents reach Salesforce, Jira, Zendesk over MCP (admin-gated writes); Data Extractors move to credits.",
+    "source": "https://help.gong.io/docs/our-monthly-updates"
+  },
+  {
+    "date": "2026-11-16",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage title now \"B2B Data and Intelligence for GTM Teams and AI Agents\" (was \"AI Prospecting\"). Nov 16 blog targets users of Explorium's Vibe Prospecting, which shuts down Dec 2, 2026.",
+    "source": "https://www.lusha.com/blog/vibe-prospecting-alternatives/"
+  },
+  {
+    "date": "2026-11-16",
+    "competitor": "hubspot",
+    "type": "x",
+    "summary": "X: \"HubSpot Shipped\" live product show, first episode Nov 19 at 10 a.m. ET; teaser shows \"Self-improving outreach\" under Prospecting.",
+    "source": "https://x.com/HubSpot/status/2122329027083968872"
+  },
+  {
+    "date": "2026-11-16",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 13. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "ChatGPT for Sales launch partner (Nov 17): ZoomInfo Sales plugin on GTM.ai with seven workflows and interactive list-builder views (\"Get a working ZoomInfo list back, not a text table\").",
+    "source": "https://www.businesswire.com/news/home/20261117926049/en/ZoomInfo-Launches-Sales-Plugin-Extensions-for-ChatGPT-Through-GTM.AI"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "clay",
+    "type": "ai",
+    "summary": "Relaunched Clay MCP plugin for ChatGPT for Sales (Nov 17): build audiences, enrichment workflows and Sequencer campaigns in chat; works on every plan including free, same credits as the app.",
+    "source": "https://www.unite.ai/clay-adds-sales-workflow-building-and-previews-to-chatgpt-plugin/"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "commonroom",
+    "type": "ai",
+    "summary": "ChatGPT for Sales partner (Nov 17): plain-English segments, bulk actions, sequence enrollment; lists up to 1,000 records sorted by recent activity or job changes.",
+    "source": "https://www.commonroom.io/blog/chatgpt-for-sales/"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "rox",
+    "type": "ai",
+    "summary": "\"Rox in ChatGPT for Sales\" (Nov 17): prospect and reach out from chat; Dots agents watch deals and prep meetings.",
+    "source": "https://x.com/rox_ai/status/2122823653670998051"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "hubspot",
+    "type": "pricing",
+    "summary": "\"HubSpot is headless\" pricing (Nov 17): Claude/ChatGPT/Gemini/Copilot access, MCP server and Agent CLI included per seat; third-party agents use plan API capacity, no credits; governed agent environment runs on credits (rates not published). CRM now in the ChatGPT sidebar (Nov 18).",
+    "source": "https://www.hubspot.com/company-news/pricing-headless"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "salesforce",
+    "type": "launch",
+    "summary": "Copilotforce with Microsoft (Nov 17, Ignite): Salesforce in Microsoft Copilot (public preview, 38+ sales skills via Salesforce MCP), grounded in Outlook and Teams relationships; Sales Cloud in Teams in pilot; Data 360 and Fabric zero-copy.",
+    "source": "https://www.salesforce.com/news/stories/copilotforce-announcement/"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "\"Paid for once\" pages now served on 1 of 22 loads (5 of 12 on Nov 16); old homepage and pricing are the default again.",
+    "source": "https://www.zoominfo.com/pricing"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "lusha",
+    "type": "x",
+    "summary": "X: Lusha Signals (job changes, promotions, hiring surges) now in the HubSpot App Marketplace (Nov 18).",
+    "source": "https://x.com/LushaData/status/2123076178445578565"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "gong",
+    "type": "jobs",
+    "summary": "Jobs: \"Land\" sales roles re-titled \"Foundations\"; 78 to 74 unique titles.",
+    "source": "https://boards.greenhouse.io/gongio"
+  },
+  {
+    "date": "2026-11-18",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 16. Not named among ChatGPT for Sales or Microsoft Copilot sales plugins. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "actively",
+    "type": "ai",
+    "summary": "Actively plugin for ChatGPT (Nov 19): per-account intelligence in ChatGPT Work or Codex, with prompts for account selection and \"who the rep should contact next\". AppFolio rolled out Actively agents to BDR and AE teams (Nov 19).",
+    "source": "https://www.actively.ai/blog/actively-now-available-in-chatgpt"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "rox",
+    "type": "launch",
+    "summary": "Integration with Microsoft Dynamics 365 Sales (release dated Nov 19): deploy the Rox revenue agent alongside an existing Dynamics CRM.",
+    "source": "https://www.rox.com/articles/rox-announces-new-integration-with-microsoft-dynamics-365-sales"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "outreach",
+    "type": "ai",
+    "summary": "Outreach Skills for ChatGPT (21 workflows) and new MCP connectors incl. G2 intent (Nov 18). Skills require the Amplify add-on with MCP Server enabled.",
+    "source": "https://www.outreach.ai/company/newsroom/outreachs-headless-architecture-powers-new-outreach-skills-for-chatgpt-as-its-connector-suite-for-mcp-tm-grows"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "commonroom",
+    "type": "launch",
+    "summary": "Nov 18 release (Common Room by Zoom): ChatGPT app \"included on every Common Room plan. No upsell.\"; enrichment and prospecting in Zoom Revenue Accelerator; Fast Enrichment API; Agentic Workflow Builder in ZRA Elite; Luma event signals.",
+    "source": "https://www.commonroom.io/blog/agentic-workflows-richer-data-smarter-outreach/"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "salesforce",
+    "type": "pricing",
+    "summary": "Agentforce Coworker update (Nov 19): 185,000+ users (vendor-reported); $50 per user per month SKU and Microsoft 365 / Google Workspace connections available now; Teams app and Coworker MCP server GA in November; scheduled tasks in December.",
+    "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "clay",
+    "type": "pricing",
+    "summary": "Pricing grid adds CLI/API search caps per 30 days (Free 100, Launch and Growth 1M, Enterprise 10M), global agent from Launch up, and Clay MCP for Reps on all plans (first seen Nov 20).",
+    "source": "https://www.clay.com/pricing"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "apollo",
+    "type": "launch",
+    "summary": "Nevara co-founders join Apollo R&D (Nov 18) to deliver the GTM Harness, 24x7 background agents and call intelligence; trade press reports an acquisition.",
+    "source": "https://www.apollo.io/magazine/nevara-co-founders-join-apollo-to-build-the-future-of-ai-go-to-market"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "Qualified (Salesforce) upgraded Piper's ZoomInfo integration to the GTM.AI API for reverse-IP company and contact enrichment (Nov 20).",
+    "source": "https://www.businesswire.com/news/home/20261120860655/en/Qualified-Upgrades-Its-ZoomInfo-Integration-to-the-GTM.AI-API-Bringing-Verified-Company-and-Contact-Data-to-Piper"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "\"Paid for once\" pages served on 7 of 18 loads (1 of 22 on Nov 18); test still running.",
+    "source": "https://www.zoominfo.com/pricing"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "hubspot",
+    "type": "ai",
+    "summary": "HubSpot Shipped (Nov 19): agents in Breeze Assistant on mobile. Governed-agent credit rates still unpublished.",
+    "source": "https://www.hubspot.com/new"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "gong",
+    "type": "ai",
+    "summary": "November release: API / MCP usage and rate-limit report for admins (hourly allowed and denied calls by endpoint or tool).",
+    "source": "https://help.gong.io/docs/generate-an-api-and-mcp-usage-report"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "unify",
+    "type": "jobs",
+    "summary": "Jobs: added BDR Manager and SDR Manager; 9 to 11 unique titles.",
+    "source": "https://jobs.ashbyhq.com/unify"
+  },
+  {
+    "date": "2026-11-20",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 18. Not named in this window's ChatGPT or Dynamics partner launches. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "salesforce",
+    "type": "pricing",
+    "summary": "Agentforce add-ons list price raised from $125 to $150 per user/month; Industries add-ons from $150 to $175 (changed between Nov 20 and Nov 23, no announcement). Coworker $50, User License $5 and Max Edition from $550 unchanged.",
+    "source": "https://www.salesforce.com/agentforce/pricing/"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "GTM One rolling out: a 'next generation ZoomInfo product' that unifies Copilot, SalesOS, GTM Workspace, Chorus and GTM Studio on a Context Graph that combines ZoomInfo data with the customer's CRM, calendars, inboxes and call recordings. Admin-enabled; onboarding webinars Nov 24, Nov 30 and Dec 3.",
+    "source": "https://gtm.ai/docs/gtm-one/home/overview-of-gtmone"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "zoominfo",
+    "type": "x",
+    "summary": "Partner early-access walkthroughs of GTM One (video Nov 18, Home screenshot Nov 20). Posted by members of ZoomInfo's partner program.",
+    "source": "https://x.com/harriskennyx/status/2123055374873907330"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "commonroom",
+    "type": "ai",
+    "summary": "Nov 20 feature list: the Chrome extension shows Common Room profiles in a side pane on LinkedIn, Salesforce, HubSpot, Outreach, Salesloft and Nooks, and 'Add and enrich contact' pulls people in from LinkedIn. Included on all plans.",
+    "source": "https://www.commonroom.io/blog/ai-sales-agents-human-approval-new-features/"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "monday CRM integration through the API Connector, powered by GTM.AI (Nov 23). Enrichment uses ZoomInfo credits.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/monday-crm-zoominfo-api-integration"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "'Paid for once' variant still in rotation: 3 of 11 homepage loads and 6 of 11 pricing loads (7 of 18 on Nov 20).",
+    "source": "https://www.zoominfo.com/pricing"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "gong",
+    "type": "site",
+    "summary": "Homepage rebuilt: the headline is now 'More wins, less work.', the title changed from 'Revenue AI OS' to 'Revenue AI', and the 'Product' nav is now 'Platform'.",
+    "source": "https://www.gong.io/"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "actively",
+    "type": "changelog",
+    "summary": "Blog (Nov 20): 'Goal Engineering: How LangChain and Actively Design Agent Goals'. Actively now calls itself one of OpenAI's launch partners for ChatGPT for Sales.",
+    "source": "https://www.actively.ai/blog"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "salesloft",
+    "type": "jobs",
+    "summary": "Jobs: 21 to 24 unique titles (finance and customer success roles).",
+    "source": "https://job-boards.greenhouse.io/salesloft"
+  },
+  {
+    "date": "2026-11-23",
+    "competitor": "us",
+    "type": "site",
+    "summary": "No change: Sales Navigator plans, product-update and help pages unchanged since Nov 20. Still not listed in ChatGPT for Sales. No public MCP.",
+    "source": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "us",
+    "type": "site",
+    "summary": "LinkedIn Download-my-data page now carries a notice (seen by users Nov 19 and 22): from December 2026 the connections export drops email address, current company and job title; first name, last name, URL and connected-on date remain. No LinkedIn announcement or help-page update yet (third-party reporting). Favours us: relationship tools lose an input; the full network stays in LinkedIn.",
+    "source": "https://tin.computer/blog/export-linkedin-connections"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "us",
+    "type": "ai",
+    "summary": "OpenAI plugin directory lists a LinkedIn plugin (developer LinkedIn): look up a professional by name, see title, company, location, follower count. Lookup only; no Sales Navigator listing, no public Sales Navigator MCP (trade reports: SNAP closed to new partners; Hiring Pro in Claude Oct 21).",
+    "source": "https://openai.com/business/plugins/linkedin/"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "GTM One pricing model (Q3 call Nov 4; credits doc Nov 13): hybrid fixed data-credit arrangements plus AI credits; MCP, CLI and API draw from the same pools; no published credit prices; GTM One also inside Salesforce (Nov 9). Pricing-page nav variant now groups by use case and role with Build with ZoomInfo: API, MCP, CLI. Paid for once seen on 4/8 homepage and 3/8 pricing loads.",
+    "source": "https://gtm.ai/docs/gtm-one/audiences/overview-of-credits"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "salesforce",
+    "type": "changelog",
+    "summary": "Agentforce Coworker: scheduled tasks and Daily Digest still expected in December 2026; Teams, mobile, desktop and Coworker MCP server GA in November. Agentforce add-ons still $150 (Industries $175).",
+    "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "clay",
+    "type": "ai",
+    "summary": "OpenAI customer story (Nov 24): Clay in ChatGPT and Codex on GPT-6 models; Clay says it is working on inbound sales development features that would let an agent show a product to a prospect.",
+    "source": "https://openai.com/business/customer-stories/clay-plugins-openai/"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage now says 32 signal types (26 on Nov 23); pricing page text now includes the plan table (Starter $49.90 a month, Pro $69.90, Premium $399.90, Scale custom; credits 400, 600, 3,400); earlier capture lacked the table so a price change cannot be confirmed.",
+    "source": "https://www.lusha.com/pricing/"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "rox",
+    "type": "changelog",
+    "summary": "Release notes Nov 25: Apps on Home widgets and local calling hours in Sequences and Dialer (rolling out).",
+    "source": "https://docs.rox.com/development/release-notes/release-notes"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "usergems",
+    "type": "launch",
+    "summary": "Redesigned AI Chrome Extension (Nov 20): Gem-E panel inside Salesforce, HubSpot, Outreach, Salesloft and Gong Engage; site navigation renamed (Data and Signals, Research Agent, Writing Agent).",
+    "source": "https://www.usergems.com/news/usergems-redesigned-ai-chrome-extension"
+  },
+  {
+    "date": "2026-11-25",
+    "competitor": "clay",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Nov 23 to 25): Clay 57 to 60; ZoomInfo 92 to 93; Salesloft 26 to 24; Actively 20 to 18; Cognism 15 to 14.",
+    "source": "https://jobs.ashbyhq.com/claylabs"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "us",
+    "type": "baseline",
+    "summary": "LinkedIn Help (Download your data) now states that beginning December 20, 2026 the connections export drops connections' email address, current company and title (name, profile URL and connected-on date stay), citing connections' privacy. Went viral Nov 26-27 (two X posts ~804K and ~455K impressions, wrongly citing Dec 1); India Today covered it Nov 27. Favours us on D2.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a1339364"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "zoominfo",
+    "type": "api",
+    "summary": "ZoomInfo Bulk API (Nov 24): one asynchronous job searches, matches and enriches up to 100,000 records (vs 10,000 via standard Search APIs), CSV/JSON/JSONL in and out; consumes data credits under the Records Under Management model, no public rates. GTM One Slack search previews Nov 25. Paid for once on 3/8 homepage and 4/8 pricing loads.",
+    "source": "https://gtm.ai/releases"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "cognism",
+    "type": "ai",
+    "summary": "New MCP & API product page (nav item marked New): MCP connector read-only for Claude/ChatGPT, Connect API for CRMs and warehouses; one credit pool across MCP, API, platform and extension, no separate MCP subscription; territories and per-rep credit limits carry over to agents. No published rates.",
+    "source": "https://www.cognism.com/mcp-api"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "salesforce",
+    "type": "changelog",
+    "summary": "Agentforce Coworker scheduled tasks and Daily Digest still expected in December 2026; no change on Agentforce pricing (add-ons $150).",
+    "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "hubspot",
+    "type": "pricing",
+    "summary": "Reported catalog figures (PPC Land via Business of GTM, Nov 25): API capacity packs $500 a month, max two; credits $0.010 pay-as-you-go. Governed agent-at-scale rates still unpublished.",
+    "source": "https://businessofgtm.com/articles/outreach-hubspot-chatgpt-agent-pricing"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "monaco",
+    "type": "site",
+    "summary": "Two comparison posts Nov 26 listing Monaco against Salesforce, HubSpot, Gong, Outreach, Apollo and Clay.",
+    "source": "https://www.monaco.com/blog"
+  },
+  {
+    "date": "2026-11-27",
+    "competitor": "zoominfo",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Nov 25 to 27): ZoomInfo 93 to 89; Rox 39 to 41; Clay 61 to 62; Gong 81 to 82. No Black Friday offers on any tracked vendor's pricing page.",
+    "source": "https://boards.greenhouse.io/zoominfo"
+  },
+  {
+    "date": "2026-11-30",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "GTM.AI public self-serve price list (tracked from Nov 30): 1,000 data + 1,000 AI credits free; top-ups from $20, no seat fees; data credits $0.45 (100) to $0.25 (100,000) per record; AI credits $0.05 flat; self-serve capped at 5 requests a second across 5 apps; \"70% off your first data credit purchase ... for a limited time\" (launch promo, the only discount seen on a tracked vendor page over Black Friday/Cyber Monday). Paid for once back on 6/8 homepage and 6/8 pricing loads (3/8 and 4/8 on Nov 27).",
+    "source": "https://gtm.ai/pricing"
+  },
+  {
+    "date": "2026-11-30",
+    "competitor": "usergems",
+    "type": "site",
+    "summary": "CEO post (Nov 30) pitches a \"Live Identity Graph\" of accounts, contacts and signals that \"updates continuously ... checks who has left, who has been promoted\", queried by agents via the UserGems MCP and API. Scoring renamed \"Scoring & Buying Stages\"; homepage FAQ dropped the money-back guarantee sentence (pricing meta description still mentions it).",
+    "source": "https://www.usergems.com/blog/ai-only-as-good-as-gtm-graph"
+  },
+  {
+    "date": "2026-11-30",
+    "competitor": "salesforce",
+    "type": "launch",
+    "summary": "AWS re:Invent (Nov 30): Salesforce plugin for AWS Quick in beta (\"powered by AIforce\"; seller skills for call summaries, finding opportunities, updating deals within Salesforce permissions); Tableau and Informatica plugins GA; Informatica MCPs GA in Bedrock AgentCore and AWS Agent Registry. Coworker scheduled tasks and Daily Digest still \"Expected in December 2026\"; Coworker included in Starter and Pro Suite (blog Nov 23).",
+    "source": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+  },
+  {
+    "date": "2026-11-30",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change follow-through: Download your data help page still says Dec 20, 2026; the separate Export connections help article has no Dec 20 note yet. X posts continued at low reach (top ~1,000 impressions Nov 28-30), some still citing Dec 1. No public reaction from tracked vendors.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-11-30",
+    "competitor": "lusha",
+    "type": "pricing",
+    "summary": "No Black November or Cyber Monday banner on Lusha pricing (standard \"Pay yearly (20% off)\"); a ZoomInfo blog claims \"up to 35% off\" yearly during a Black November offer, not confirmed on Lusha's page. No Cyber Monday offers on any tracked vendor pricing page.",
+    "source": "https://www.lusha.com/pricing/"
+  },
+  {
+    "date": "2026-11-30",
+    "competitor": "gong",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Nov 27 to 30): Gong 82 to 78; ZoomInfo 89 to 88; Salesloft 24 to 23; Clay 62 to 63; others unchanged.",
+    "source": "https://boards.greenhouse.io/gongio"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "GTM One generally available (Dec 1) and new pricing (Dec 2): no per-seat licenses, unlimited users and every capability in every package (Chorus, WebSights, intent, ad audiences to LinkedIn and Meta, champion job changes). Teams packages from $3K a year; Enterprise adds SCIM, Data Passport and a higher API rate limit. Two credit types (ZoomInfo credits for data, Workflow credits for agent work), credit package or unmetered (fair use). Records paid for once, shared across the company, free to update for 12 months. \"Paid for once\" on 8/8 homepage and 8/8 pricing loads. CFO at UBS (Nov 30): migration Q4 to Q1 about six months before renewal; API/MCP consumption more than doubled in Q3.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-gtm-one-flexible-pricing"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "salesloft",
+    "type": "pricing",
+    "summary": "Pricing & Packaging page replaces the talk-to-sales page: three packages (Sales execution, Revenue predictability, Connected revenue; FAQ: Engage IQ, Forecast IQ, Revenue System), no dollar figures. Per user, \"not credits or usage\"; \"30-40% less than comparable platforms\"; every package includes conversation intelligence, CRM Sync, Analytics and MCP Read; agents are per-seat add-ons.",
+    "source": "https://www.salesloft.com/pricing"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "B2B Data Decay Report 2026 (Dec 2): 12.17% of US VP and C-suite sales leaders changed employer in 12 months (18,976 of 155,900); 24.67% over 24 months, 33.85% over 36. Counts only detected employer changes, so \"every rate is a floor.\" Says the widely quoted 22.5%, 30% and 70% decay figures have no traceable method.",
+    "source": "https://www.lusha.com/blog/b2b-data-decay-report-2026/"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "clay",
+    "type": "launch",
+    "summary": "Workflows generally available (Dec 2): search trigger up to 5M people or companies, waterfalls, Bombora intent, credit limits and budgets, version history. Week-of-Nov-23 roundup: Agent Spend Controls (one budget and credit limit per user across Global Agent, MCP, API and CLI), Workflow Functions, Add Person to Sequence.",
+    "source": "https://www.clay.com/blog/workflows-generally-available"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "gong",
+    "type": "ai",
+    "summary": "Gong MCP client lets Gong Assistant and Custom Agents act in other tools (Vidyard, Canva, Accord, Trumpet and others in the Gong Collective); previously agents could act only inside Gong. Gong Labs Playback 2026 covers 20.6M conversations.",
+    "source": "https://www.gong.io/blog/gong-collective-integrations-dec-2026"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "usergems",
+    "type": "site",
+    "summary": "Homepage hero now \"Every in-market buyer. Every channel. Prove it worked.\"; pricing page dropped three money-back-guarantee lines (one \"Results guaranteed\" line remains); listed address moved from San Francisco to Miami.",
+    "source": "https://www.usergems.com/"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "salesforce",
+    "type": "changelog",
+    "summary": "Agentforce Coworker scheduled tasks and Daily Digest still \"Expected in December 2026\". Missionforce Foundry for government launched Dec 1. Q3 FY27 earnings Dec 2, 2 PM PT.",
+    "source": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Download your data still says Dec 20, 2026; Export connections help article still unchanged. No tracked vendor reaction. A few low-reach X posts (under 100 impressions) said Sales Navigator \"hasn't kept up.\"",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-02",
+    "competitor": "clay",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Nov 30 to Dec 2): Clay 63 to 66; ZoomInfo 88 to 91; Salesloft 23 to 20; Gong 78 to 77; Actively 18 to 19; others unchanged.",
+    "source": "https://jobs.ashbyhq.com/claylabs"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "GTM Context Graph release (Dec 3): \"the live map of every account, the people in it and the history between them\"; resolves CRM, call, email and third-party records; \"self-healing\" with job changes verified by multiple sources and human researchers; automatically tags CRM contacts who switched jobs and finds people present in conversations but absent from the CRM. ZoomInfo says Demo a Day averages about 800 registrations a day.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-gtm-context-graph-stays-current"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "zoominfo",
+    "type": "api",
+    "summary": "GTM One Agent Teams can be called through a REST API and the MCP server (agent team entry points); credits can be bought in a Web Store inside Billing (Dec 3). Paid for once and Teams from $3K on 8 of 8 pricing loads; GTM One credit dollar rates still unpublished.",
+    "source": "https://gtm.ai/docs/gtm-one/agent-teams/choose-where-an-agent-team-can-be-called-from"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "salesforce",
+    "type": "pricing",
+    "summary": "Agent access pricing (Dec 2): personal agents included with seats, pooled monthly allowance of 200 (Starter/Pro Suite), 500 (Enterprise/Unlimited), 5,000 (Core/Advanced) or 12,500 (Max/Agentforce 1) actions per user; enterprise agents metered from the first action at $0.01 (Standard) or $0.10 (Advanced) in Flex Credits; mandatory agent registration. Registration GA Dec 8, enterprise and partner agents targeted February; no metering before 30 days' notice.",
+    "source": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "salesforce",
+    "type": "ai",
+    "summary": "ChatGPTforce with OpenAI (Dec 2): enhanced Salesforce in ChatGPT plugin on the new MCP server, voice, OpenAI dots proactive agents. Agent Identity (GA Dec 8) and Agent Memory knowledge graph (GA) on Dec 3. Q3 FY27: revenue $11.6B (+13%), weekly MCP calls more than 6x Q/Q, no Agentforce ARR figure disclosed. Coworker scheduled tasks still \"Expected in December 2026\".",
+    "source": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "hubspot",
+    "type": "api",
+    "summary": "MCP server expansion (Dec 3): dynamic segments and lists, brand context, social publishing, data-model tools, contact imports, property history, read-only Sensitive Data, natural-language search across calls, emails, notes and files. ChatGPT Ads integration with closed-deal attribution and an unpriced AI Growth Bundle (Dec 4, per secondary reports).",
+    "source": "https://www.weekcrm.com/news/2026-12-04-hubspot-adds-chatgpt-ads-integration-and-expands-chatgpt-con"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "rox",
+    "type": "site",
+    "summary": "Revenue Bench (Dec 3, with Snorkel AI): 49 models on 36 sales tasks; top models average about 85-91% on steps but fully complete only about 30% of tasks, close to zero on RevOps and SDR work. Launches Rox Research.",
+    "source": "https://www.prnewswire.com/news-releases/leading-ai-agents-fully-complete-fewer-than-a-third-of-sales-tasks-new-rox-revenue-agent-benchmark-finds-302957291.html"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Download your data article updated (Dec 3-4), still Dec 20, 2026, now says privacy settings govern email inclusion until then; Export connections article still unchanged (\"2 years ago\"). 16 days to go.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a1339364"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "lusha",
+    "type": "api",
+    "summary": "API v2.23.0 (Dec 1): keyContacts on company enrichment.",
+    "source": "https://docs.lusha.com/changelog/overview"
+  },
+  {
+    "date": "2026-12-04",
+    "competitor": "clay",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 2 to Dec 4): Clay 66 to 62; ZoomInfo 91 to 92; Gong 77 to 76; Salesloft 20 to 19; others unchanged.",
+    "source": "https://jobs.ashbyhq.com/claylabs"
+  },
+  {
+    "date": "2026-12-07",
+    "competitor": "hubspot",
+    "type": "pricing",
+    "summary": "Inbound Agent public beta (Dec 1), now listed as \"Inbound Agent BETA\" on the Sales Hub pricing table (Starter and above, all hubs): qualifies website visitors with CRM context and books meetings; outcome-priced at 1,000 HubSpot Credits per qualified lead, 100 per partially qualified, disqualified free; 14-day free access. A Dec 7 analysis of HubSpot's credit supplement says other agent rates are flat with no volume tier.",
+    "source": "https://community.hubspot.com/t/inbound-agent-is-now-in-public-beta/166309"
+  },
+  {
+    "date": "2026-12-07",
+    "competitor": "salesforce",
+    "type": "api",
+    "summary": "Headless Toolkit help article (Dec 3): standard system integrations and non-agent API calls remain unchanged; every API request by a registered third-party agent (direct or MCP) is a metered Agent Action, billed to the customer's org, not to ISVs; Salesforce MCP Server use requires registration regardless of contract date; GA MCP servers released before Dec 2026 retire Dec 2027; orgs need a Flex Credit SKU (Foundations $0). Registration GA Dec 8.",
+    "source": "https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1"
+  },
+  {
+    "date": "2026-12-07",
+    "competitor": "monaco",
+    "type": "site",
+    "summary": "Blog ranking \"Best Account-Based Prospecting Tools\" (Dec 7): Monaco, Clay, Apollo, ZoomInfo, HubSpot, Salesforce; LinkedIn and Sales Navigator not included. Monaco's signals include common investors, job postings, tech stack and website visitors.",
+    "source": "https://www.monaco.com/blog/best-account-based-prospecting-tools"
+  },
+  {
+    "date": "2026-12-07",
+    "competitor": "outreach",
+    "type": "launch",
+    "summary": "Outreach now live on the ServiceNow Store: sequence prospects and complete email and call tasks inside ServiceNow CRM with synced data (Dec 7, per a LinkedIn announcement reported by WeekCRM).",
+    "source": "https://www.weekcrm.com/news/2026-12-07-outreach-launches-on-the-servicenow-store"
+  },
+  {
+    "date": "2026-12-07",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note) while Download your data states Dec 20, 2026. 13 days to go.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-07",
+    "competitor": "clay",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 4 to Dec 7): Clay 62 to 61; ZoomInfo 92 to 91; Gong 76 to 77; Salesloft 19 to 18; others unchanged.",
+    "source": "https://jobs.ashbyhq.com/claylabs"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "salesforce",
+    "type": "launch",
+    "summary": "Geminiforce with Google Cloud (Dec 9): Salesforce in Gemini plugin (beta) lets sellers create customer briefs, pitch decks and follow-ups from live Salesforce data in Google Workspace, with prebuilt sales skills; every Salesforce update approved before saving. Slack in Gemini today, Gemini in Slack coming soon, Tableau in Gemini available. KPMG design partner (20+ use cases incl. relationship intelligence).",
+    "source": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "Plugin for Google Cloud's Gemini agent via GTM.ai (Dec 9): interactive ZoomInfo views inside Gemini; seven workflows incl. daily meeting/account-signal brief, ICP list builder and Scoops/intent view; per-user ZoomInfo sign-in; available to mutual customers.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-launches-plugin-for-gemini-agent"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "clay",
+    "type": "pricing",
+    "summary": "New Flex plan (Dec 8): $50/mo billed monthly, 500 data credits + 3,000 actions, all marketplace providers, Claygent and global agent, Sequencer up to 1,000 leads/mo, Workflows, CLI/API/MCP; top-ups at a 30% premium. Pricing page rebuilt (Individuals & Small Teams / Growth Stage & Enterprises); Launch adds unlimited search and job-change/intent signals; Growth adds website de-anonymization.",
+    "source": "https://www.clay.com/blog/introducing-flex"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "Wells Fargo TMT Summit (Dec 8): ACV mix moving from about two-thirds seats toward 50/50 seat vs non-seat; pricing spans seat plans, fixed non-seat and pre-committed consumption; GTM One incentives incl. unlimited seats; new-surface credit consumption up 100%+ Q/Q in Q3; upmarket 77% of business. \"Paid for once\" 8/8 loads; credit rates unpublished.",
+    "source": "https://quartr.com/events/zoominfo-technologies-inc-zi-10th-annual-wells-fargo-tmt-summit_3ezQ9G9M"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "outreach",
+    "type": "launch",
+    "summary": "AI ARR up 545% Y/Y in Q3 (51% Q/Q); monthly MCP credit usage up 22x Aug to Nov; 60+ MCP tools and 26 connectors; MCP server in Claude, ChatGPT, Codex, Bedrock, Copilot, Gemini and Agentforce (Dec 9).",
+    "source": "https://www.outreach.ai/company/newsroom/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "salesloft",
+    "type": "api",
+    "summary": "Enhanced ChatGPT plugin (Dec 8): deal, buying-group and conversation side panel in ChatGPT (Business/Enterprise + entitlement); MCP write-back (create cadences, add contacts) targeted for December early access.",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "salesforce",
+    "type": "api",
+    "summary": "Agent registration, Headless Toolkit app and Salesforce MCP Server GA in Dec 8 release notes; metering after 30 days' notice. Hunter \"Now in pilot. Beta coming Q1 2027\" (X, Dec 9). AI Skills in Coworker GA (Dec 8); scheduled tasks not yet shipped.",
+    "source": "https://help.salesforce.com/s/articleView?id=release-notes.rn_salesforce_hosted_mcp.htm&language=en&release=264&type=5"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "hubspot",
+    "type": "api",
+    "summary": "\"12 Days of HubSpot Headless\" (from Dec 7): Day 3 (Dec 9) lets admins configure HubSpot (custom properties, objects, pipelines) via the MCP connector from Claude or ChatGPT; Refounding Day 26 on MCP tools at scale.",
+    "source": "https://x.com/dharmesh/status/2130701862437351605"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "actively",
+    "type": "site",
+    "summary": "SalesBench (Dec 8): 275 sales tasks, 28 models; no model above 56% vs expert sellers, newer models often worse, models score 4% at identifying what a stakeholder stands to gain or lose.",
+    "source": "https://www.actively.ai/blog/salesbench-newer-ai-models-worse-at-sales"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "monaco",
+    "type": "pricing",
+    "summary": "Pricing explainer (Dec 7): $10,000 upfront for 1,000,000 credits, then usage-based, no seat or platform fees, compared against per-seat HubSpot/Salesforce. Lead-scoring tools ranking (Monaco, HubSpot, Salesforce, Clay, ZoomInfo) without LinkedIn.",
+    "source": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "lusha",
+    "type": "pricing",
+    "summary": "Plan table adds Website Visitors (Pro and up) and Waterfall enrichment (Starter and up); API v2.25.0 (Dec 9) adds suggested ICPs in the Lusha MCP.",
+    "source": "https://www.lusha.com/pricing/"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "usergems",
+    "type": "pricing",
+    "summary": "Pricing page drops the last \"Results guaranteed -- Money back\" line.",
+    "source": "https://www.usergems.com/pricing"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 11 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-09",
+    "competitor": "cognism",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 7 to Dec 9): Cognism 14 to 8; ZoomInfo 91 to 85; Gong 77 to 76; Actively 19 to 18; Monaco 18 to 19; others unchanged.",
+    "source": "https://boards-api.greenhouse.io/v1/boards/cognism/jobs"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "GTM.ai pricing rebuilt: new Teams plan \"Starting at $3K per year\" (sales-led) with unlimited users, every capability, Chorus, mobile numbers, pay once per record for 12 months; pay as you go now capped at 10 users; credits renamed ZoomInfo/Workflow; published per-credit rates ($0.38 data, $0.05 AI) removed; new FAQ vs Clay (\"one credit pool, no seats\").",
+    "source": "https://gtm.ai/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "zoominfo",
+    "type": "launch",
+    "summary": "Acquired Lavender (Dec 10), AI email coach/agent built on 2B+ emails; not a separate SKU, folded into GTM Context Graph, GTM One and GTM.ai; terms undisclosed; third AI deal since September.",
+    "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-lavender"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "Barclays (Dec 10): GTM One GA, Q4 new business leads with it; won't force customers off seats, over-seated customers can move to consumption credits; MCP/API consumption +100% Q/Q mostly on existing entitlements, monetized at renewal in 6-9 months; aims to be \"the context and data plugin for wherever that work gets done\".",
+    "source": "https://www.investing.com/news/transcripts/zoominfo-at-barclays-tech-conference-gtm-one-takes-center-stage-93CH-5080202"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "seamless",
+    "type": "site",
+    "summary": "Homepage relaunched: \"The World's Best Go-To-Market Data\", \"NEW Seamless MCP server\", \"1.4B+ verified emails and 448M+ phone numbers, researched live, for your GTM team and agents\" (was 1.8B+/414M+); Claude and ChatGPT apps in menu. X (Dec 11): reverse lookup from a LinkedIn URL.",
+    "source": "https://seamless.ai/"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "hubspot",
+    "type": "api",
+    "summary": "12 Days of HubSpot Headless: Day 4 (Dec 10) native HubSpot reports built inside Claude; Day 5 (Dec 11) data cleanup in Claude written back to HubSpot.",
+    "source": "https://x.com/dharmesh/status/2131126666768310706"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "monaco",
+    "type": "site",
+    "summary": "Homepage repositioned from \"The first revenue engine for startups\" to \"The AI revenue platform\": \"AI makes legacy CRM obsolete. Monaco is what replaces it.\"",
+    "source": "https://www.monaco.com"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "apollo",
+    "type": "site",
+    "summary": "Awards release (Dec 10): 5M+ users (doubled Y/Y), 600K companies; Ramp Dec data: fastest-growing sales data provider, top choice for first-time buyers.",
+    "source": "https://www.prnewswire.com/news-releases/apollo-named-to-incs-best-in-business-and-ranks-in-top-100-of-deloitte-technology-fast-500-302962684.html"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 9 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-11",
+    "competitor": "gong",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 9 to Dec 11): Clay 61 to 58; Gong 76 to 69; Cognism 8 to 6; Salesloft 18 to 17; ZoomInfo 85 to 86; others unchanged.",
+    "source": "https://boards-api.greenhouse.io/v1/boards/gongio/jobs"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "hubspot",
+    "type": "api",
+    "summary": "12 Days of HubSpot Headless Days 6-8: audit logs readable via MCP from Claude/ChatGPT (Dec 12); campaigns built, launched and tracked from Claude, with engaged-but-unbooked contacts queued for sales follow-up (Dec 13); marketing emails created from a prompt (Dec 14). No new pricing.",
+    "source": "https://x.com/dharmesh/status/2132153909795774800"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "salesforce",
+    "type": "ai",
+    "summary": "Salesforce in Claude: help pages say the beta is \"no longer taking new customers while we prepare for general availability\"; no GA announcement on the Dec 14 target; requires Enterprise+ and a direct Anthropic subscription; Trailblazer session Dec 15 10 AM ET.",
+    "source": "https://help.salesforce.com/s/articleView?id=platform.set_up_salesforce_in_claude.htm&language=en&type=5"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Homepage hero now \"Accurate data and signals, enriched with your business context, wherever your team and agents work.\" API/MCP v2.26.0 (Dec 11) adds open-jobs filters (department, seniority, location, total) to company prospecting.",
+    "source": "https://www.lusha.com/"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "monaco",
+    "type": "site",
+    "summary": "Blog (Dec 12): agents read HubSpot or Salesforce via read-only key and propose a full migration plan in under an hour; data loads in under an hour after approval.",
+    "source": "https://www.monaco.com/blog/replacing-your-crm"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "X (Dec 14): \"Written ZoomInfo off as the grandad of GTM? Come see GTM One live\" - weekday demos to Dec 18, Henry Schuck at the final session.",
+    "source": "https://x.com/ZoomInfo/status/2132473700213489846"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 6 days to go. Sales Navigator not listed in Gemini, ChatGPT, Claude or Copilot.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-14",
+    "competitor": "zoominfo",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 11 to Dec 14): ZoomInfo 86 to 82; Clay 58 to 57; Actively 18 to 19; Cognism 6 to 7; Salesloft 17 to 18; others unchanged.",
+    "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "salesforce",
+    "type": "ai",
+    "summary": "Salesforce in Claude GA (Dec 15) on Claude Team and Enterprise: adds Marketing, Revenue and Commerce skills to the 37 sales skills; Agent Identity, Agent Tracing (beta), artifact templates on AgentExchange; agent capacity included in existing editions (\"no separate access fee\"), Max for more. Legora: >50% of opportunities created/updated in Claude.",
+    "source": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "Pricing page splits Teams into Starter (from $3K/yr) and new Pro (from $10K/yr, \"enough credits for basic CRM enrichment\", discounted credit pricing) plus Enterprise; unmetered option now says \"Workflow credits are included and stay metered\" (was \"No meter on day-to-day work\"). Credit counts/rates still unpublished.",
+    "source": "https://www.zoominfo.com/pricing"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "zoominfo",
+    "type": "ai",
+    "summary": "GTM.ai releases (Dec 15): ZoomInfo MCP Server in Databricks Marketplace; data release adds ~1.95M mobiles, 203K emails, 442K net-new contacts weighted to India, UK, Brazil, Netherlands, Australia.",
+    "source": "https://gtm.ai/releases"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "hubspot",
+    "type": "ai",
+    "summary": "12 Days of Headless Day 9 (Dec 15): intent signals in Claude/ChatGPT - hiring, fundraising and engagement signals, segments of recently hiring companies, lookalike accounts across the book. Day 10 (Dec 16): HubSpot via agents on laptop, CarPlay, Ray-Ban glasses. No pricing.",
+    "source": "https://x.com/dharmesh/status/2132891580960788500"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "lusha",
+    "type": "ai",
+    "summary": "API/MCP v2.28.0 (Dec 16): saved and recent searches in MCP (saved_searches_list free; saved_search_run uses prospecting credits); zero-result searches suggest up to 3 saved searches.",
+    "source": "https://docs.lusha.com/changelog/overview"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "rox",
+    "type": "ai",
+    "summary": "Release notes (Dec 16): Rox Apps - custom interactive apps built from Rox Chat on live revenue data with agent actions - now available to all enterprise customers.",
+    "source": "https://docs.rox.com/release-notes/weekly-release"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "monaco",
+    "type": "site",
+    "summary": "Homepage hero \"Agents work. You close.\" -> \"Agents work. You grow.\"; \"Run your outreach\" -> \"Run your demand gen\".",
+    "source": "https://www.monaco.com"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 4 days to go. Sales Navigator still not listed in Gemini, ChatGPT, Claude or Copilot.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-16",
+    "competitor": "zoominfo",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 14 to Dec 16): ZoomInfo 82 to 78; Gong 69 to 66; Clay 57 to 55; Actively 19 to 21; Cognism 7 to 8; Rox 41 to 42; Monaco 19 to 18; others unchanged.",
+    "source": "https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "rox",
+    "type": "ai",
+    "summary": "Long-horizon Revenue Agent (early access) added to Dec 16 release notes after the Dec 16 snapshot: takes a revenue target and works toward it over days, weeks and months with persistent memory; plus Forecasting (deal health, evidence, scenarios). CEO (Dec 17): \"Rox can now be your entire Agentic CRM\", pitches migrating off Salesforce. No pricing.",
+    "source": "https://www.rox.com/docs/release-notes/release-notes"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "hubspot",
+    "type": "ai",
+    "summary": "12 Days of Headless Day 11 (Dec 17): ChatGPT ad campaigns, landing pages and ebooks created from ChatGPT; ad account performance via MCP. Day 12 (Dec 18): set up and launch a sequence from the agent, with enrollment checks and confirmation before send. No pricing. Inbound Agent pricing unchanged.",
+    "source": "https://x.com/TarahoneyAdham/status/2133927479886713091"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change: Export connections help article still unchanged (\"2 years ago\", no Dec 20 note). 2 days to go. Vendor reactions: Kimono opened its beta early citing the export change; outbound PSAs urge downloading before Dec 20. Sales Navigator still not listed in Gemini, ChatGPT, Claude or Copilot.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "seamless",
+    "type": "site",
+    "summary": "Homepage A/B test (experiment #884, hidden by default): variant adds \"Install in Claude / Codex / Cursor\" buttons that open the assistant with a setup prompt; \"Seamless agent\" finds, verifies and launches campaigns, \"free on every plan\"; panel shows \"Connection request pending. Sent 3 weeks ago.\"",
+    "source": "https://seamless.ai/"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "apollo",
+    "type": "ai",
+    "summary": "Launch partner for Anthropic \"Sign in with Claude\" (beta, Dec 16): users sign up for or connect the Apollo plugin with their Claude account. HubSpot listed as coming soon.",
+    "source": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "\"AI recommendations\" renamed \"Top Leads\" (ranked list daily), now included on Free and Starter (previously not included); pricing FAQ: Pro includes 2 seats, grows to 10; Premium includes 5, grows to 25. Dec 18 guide \"How to use Lusha in ChatGPT\" (every plan incl. Free).",
+    "source": "https://www.lusha.com/pricing/"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "zoominfo",
+    "type": "pricing",
+    "summary": "Pricing page adds \"Looking for SalesOS?\" card: SalesOS \"Now part of\" GTM One. Starter $3K / Pro $10K unchanged; credit counts unpublished; gtm.ai/pricing still says Teams. Demo a Day finale with Henry Schuck Dec 18 10 AM PT, no announcements yet.",
+    "source": "https://www.zoominfo.com/pricing"
+  },
+  {
+    "date": "2026-12-18",
+    "competitor": "rox",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 16 to Dec 18): Rox 42 to 44 (two Strategic AEs); Clay 55 to 54; Salesloft 18 to 17; UserGems 4 to 5; ZoomInfo 78 to 78 (7 added, 7 removed incl. SDR and demand-gen roles); others unchanged.",
+    "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
+  },
+  {
+    "date": "2026-12-21",
+    "competitor": "hubspot",
+    "type": "ai",
+    "summary": "12 Days of Headless bonus Day 13 (Dec 21): HubSpot Workflows support in Claude via MCP (coming soon to all agents). Analyze, create, edit and troubleshoot workflows in natural language with UI-mirrored permissions, Claude-specific admin controls, and confirmation before publish. No separate pricing.",
+    "source": "https://x.com/dharmesh/status/2135058569900765196"
+  },
+  {
+    "date": "2026-12-21",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "Shutting down standalone Lavender AI Email Coach on Dec 31, 2026 (three weeks after Dec 10 acquisition); lavender.ai confirms coach and help articles retire Dec 31. Demo a Day finale with Henry Schuck now gated on demand; Starter $3K / Pro $10K credit counts still unpublished and gtm.ai/pricing still lists Teams.",
+    "source": "https://www.lavender.ai"
+  },
+  {
+    "date": "2026-12-21",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Connections-export change went live Sunday Dec 20 (sellers on X confirm emails, companies and job titles are removed, leaving name, profile URL and connection date). Export connections help article (a566336) still says \"Last updated: 2 years ago\" with no Dec 20 note; Download your data (a1339364) still uses future tense.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-21",
+    "competitor": "salesforce",
+    "type": "pricing",
+    "summary": "Agentforce pricing page adds Coworker ($50/user/mo), Max Edition ($550/user/mo), Agentforce Industries add-ons ($175/user/mo) and Agentforce add-ons ($150/user/mo) to the comparison table plus a currency-picker Coworker card. Highlighted BACA Systems using Salesforce in Claude across 1,400+ custom objects.",
+    "source": "https://www.salesforce.com/agentforce/pricing/"
+  },
+  {
+    "date": "2026-12-21",
+    "competitor": "rox",
+    "type": "jobs",
+    "summary": "Jobs (raw posting counts, Dec 18 to Dec 21): Rox 44 to 48 (+4 Enterprise AEs in SF, NY, Denver, Austin); Clay 54 to 55; Actively 21 to 22; Salesloft 17 to 18; Gong 66 to 65 (+1 Sr AI Backend Engineer, -2); ZoomInfo 78 to 78 (+2/-2); others unchanged.",
+    "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
+  },
+  {
+    "date": "2026-12-23",
+    "competitor": "apollo",
+    "type": "ai",
+    "summary": "Launched Apollo Agents (Lead Discovery, Sequence Creation, Sequence Optimization) with a new top-level AI nav (AI Overview, Apollo Agents, MCP, AI Assistant, API) and homepage/pricing placement. Scheduled daily/weekly/monthly runs with per-run credit caps and approval in AI Assistant or Slack; gated to Professional and Organization plans.",
+    "source": "https://www.apollo.io/product/agents"
+  },
+  {
+    "date": "2026-12-23",
+    "competitor": "actively",
+    "type": "ai",
+    "summary": "Overhauled site as an 'AI lab building models and agents for GTM' and launched ACT-1 (specialized sales model, $1,000 free credits, 64% vs GPT-6.2 Astra 56.0% on vendor-run SalesBench with Vals AI & Fireworks) plus Agent Memory (8 sources incl. CRM, calls, Slack, LinkedIn) exposed via Actively MCP and REST API.",
+    "source": "https://www.actively.ai/model"
+  },
+  {
+    "date": "2026-12-23",
+    "competitor": "hubspot",
+    "type": "ai",
+    "summary": "Wrapped 12 Days of Headless with bonus Day 14 (Dec 22\u201323): reps can use Claude via HubSpot MCP to recommend custom signals from existing customer/deal context and enable company intent-signal tracking directly from Claude with explicit HubSpot Credits spend approval. Dharmesh Shah also launched AgentFirst.ai in free public beta (Dec 21).",
+    "source": "https://x.com/dharmesh/status/2135526743155016119"
+  },
+  {
+    "date": "2026-12-23",
+    "competitor": "us",
+    "type": "site",
+    "summary": "Export connections help doc (a566336) updated Dec 21 ('Last updated: 2 days ago') to add EU/EEA/Switzerland Member Portability APIs, but still omits any note on the Dec 20 removal of emails, companies and job titles from CSV exports; Download your data (a1339364) still uses future tense.",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a566336"
+  },
+  {
+    "date": "2026-12-23",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Renamed Top Leads to AI Top Leads (Scale only), refreshed published US sales-leader job-change decay measurement to 13.29% (158,744 contacts, Dec 20), and published Lusha vs ZoomInfo 2027 comparison. Clay unified pricing CTAs to 'Start free trial'; Jobs (Dec 21\u201323): Salesloft 18\u219220, Rox 48\u219247, Clay 55\u219254, Cognism 8\u21927, Gong 65\u219265 (+4/-4), ZoomInfo 78\u219278 (+4/-4).",
+    "source": "https://www.lusha.com/"
+  }
 ]
