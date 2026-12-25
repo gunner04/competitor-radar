@@ -1615,5 +1615,33 @@
     "type": "site",
     "summary": "Renamed Top Leads to AI Top Leads (Scale only), refreshed published US sales-leader job-change decay measurement to 13.29% (158,744 contacts, Dec 20), and published Lusha vs ZoomInfo 2027 comparison. Clay unified pricing CTAs to 'Start free trial'; Jobs (Dec 21\u201323): Salesloft 18\u219220, Rox 48\u219247, Clay 55\u219254, Cognism 8\u21927, Gong 65\u219265 (+4/-4), ZoomInfo 78\u219278 (+4/-4).",
     "source": "https://www.lusha.com/"
+  },
+  {
+    "date": "2026-12-25",
+    "competitor": "hubspot",
+    "type": "ai",
+    "summary": "CTO Dharmesh Shah confirmed on X (Dec 24) that HubSpot is moving toward GTM infrastructure for external AI agents on the backend and is actively reworking pricing and packaging for the agentic world.",
+    "source": "https://x.com/dharmesh/status/2136138255099699358"
+  },
+  {
+    "date": "2026-12-25",
+    "competitor": "lusha",
+    "type": "site",
+    "summary": "Published Lusha vs Apollo comparison (Dec 24, claiming 86% global / 85% US phone accuracy and monthly credit rollover) and promoted a single-session 6-step outbound campaign built with Claude Code + Lusha API.",
+    "source": "https://www.lusha.com/blog/lusha-vs-apollo/"
+  },
+  {
+    "date": "2026-12-25",
+    "competitor": "monaco",
+    "type": "site",
+    "summary": "Published 3 Christmas Day CRM-migration posts targeting Salesforce and HubSpot Starter (blog 28 to 31 posts) and refreshed blog categories (AI Revenue Platform, Buyers Guides, Sales Playbooks).",
+    "source": "https://www.monaco.com/blog"
+  },
+  {
+    "date": "2026-12-25",
+    "competitor": "zoominfo",
+    "type": "site",
+    "summary": "Added a New badge beside the GTM One wordmark in its homepage hero eyebrow; Lavender Dec 31 sunset banner stays live and Starter/Pro credit counts remain unpublished. Jobs (Dec 23 to Dec 25): ZoomInfo 78 to 76, Gong 65 to 63, Salesloft 20 to 18, Actively 22 to 21, Cognism 7 to 5; others flat.",
+    "source": "https://www.zoominfo.com"
   }
 ]
