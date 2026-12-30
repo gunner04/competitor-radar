@@ -1678,5 +1678,54 @@
   "type": "site",
   "summary": "Export connections (a566336) and Download your data (a1339364) unchanged ('Last updated: 7 days ago'): a566336 still omits the Dec 20 CSV field-removal notice and a1339364 still uses future tense. Sales Navigator still absent from ChatGPT apps directory (434 apps, same as Dec 18) and Claude plugin marketplace.",
   "source": "https://www.linkedin.com/help/sales-navigator/answer/a566336"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "lusha",
+  "type": "launch",
+  "summary": "Chrome extension now recognizes more profiles on Sales Navigator and Recruiter; more contacts have phone or email, and many duplicate profiles were merged (Dec 29). Free plan search moved to Workspace; Prospecting is no longer on the Free plan. Added subsidiary lookup by parent company and premium funding and IPO history on API and MCP (Unified Credits plan only).",
+  "source": "https://www.lusha.com/releases/product-roundup-week-of-december-28-2026/"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "monaco",
+  "type": "changelog",
+  "summary": "Homepage title changed from 'Monaco – The AI revenue platform' to 'Monaco: legacy CRM replacement and GTM revenue platform', with a new FAQ for teams of 20 to 40+ users. Pricing copy now says the $10,000 commit is all usage credits, with unlimited users and unlimited agents; the $10,000 commit is unchanged.",
+  "source": "https://www.monaco.com/pricing"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "lusha",
+  "type": "pricing",
+  "summary": "Pricing page added a per-action Credits breakdown (verified email 1 credit, phone number 5, GTM Intelligence 1, website visitor 2), daily API limits and add-on prices. Entry prices and plans.json (5.6) unchanged. On X (Dec 30), announced its first Forward Deployed Engineering (FDE & GTME) team and promoted Lusha MCP for Microsoft Copilot.",
+  "source": "https://www.lusha.com/pricing/"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "hubspot",
+  "type": "x",
+  "summary": "CTO Dharmesh Shah promoted using Claude as the interface and HubSpot as GTM infrastructure, claiming HubSpot's Claude MCP connector is the #17 most popular connector and #1 in sales and #1 in marketing (unverified claim). HubSpot also posted 'Go headless. Keep your head.' No new pricing.",
+  "source": "https://x.com/dharmesh/status/2137986903685386549"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "usergems",
+  "type": "changelog",
+  "summary": "Homepage changed Gem-E's signal claim from '600+ signals' to '30+ native account- and contact-level signals, plus custom signals from the Research Agent'.",
+  "source": "https://www.usergems.com/"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "Pricing A/B test continues: six repeat loads split 3/3 between Starter + Enterprise and Starter/Pro/Enterprise. Lavender's email coach still retires Dec 31. Jobs (Dec 28 to 30): ZoomInfo 76 to 71 (-8, +3); Gong 63 (one swap); others unchanged.",
+  "source": "https://www.zoominfo.com/pricing"
+ },
+ {
+  "date": "2026-12-30",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Export connections (a566336) and Download your data (a1339364) content unchanged; both now show 'Last updated: 1 week ago'. a566336 still omits the Dec 20 CSV field-removal notice and a1339364 still uses future tense. Sales Navigator still absent from ChatGPT apps directory and Claude plugin marketplace.",
+  "source": "https://www.linkedin.com/help/sales-navigator/answer/a566336"
  }
 ]
