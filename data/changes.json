@@ -1727,5 +1727,40 @@
   "type": "site",
   "summary": "Export connections (a566336) and Download your data (a1339364) content unchanged; both now show 'Last updated: 1 week ago'. a566336 still omits the Dec 20 CSV field-removal notice and a1339364 still uses future tense. Sales Navigator still absent from ChatGPT apps directory and Claude plugin marketplace.",
   "source": "https://www.linkedin.com/help/sales-navigator/answer/a566336"
+ },
+ {
+  "date": "2027-01-01",
+  "competitor": "monaco",
+  "type": "changelog",
+  "summary": "Added footer links to dedicated Salesforce and HubSpot replacement pages. Monaco says its agents write migration plans in under an hour, and that its platform replaces the CRM, contact database, sequencer, dialer and call recorder. Published an account research guide on Dec 31. Pricing unchanged: $10,000 commit as usage credits, unlimited users and agents.",
+  "source": "https://www.monaco.com/solutions/replace-salesforce"
+ },
+ {
+  "date": "2027-01-01",
+  "competitor": "usergems",
+  "type": "changelog",
+  "summary": "Published ten articles dated Dec 31 for marketing operations, four comparing UserGems with Clay. The ABM guide describes agents selecting accounts and running campaigns from Claude or ChatGPT through the UserGems MCP.",
+  "source": "https://www.usergems.com/blog/how-to-run-abm-with-ai-agents"
+ },
+ {
+  "date": "2027-01-01",
+  "competitor": "hubspot",
+  "type": "x",
+  "summary": "CTO Dharmesh Shah described using a personal AI agent to create and set up a free HubSpot account without the classic interface, then connecting HubSpot MCP. A personal experiment, not a launch; no pricing change.",
+  "source": "https://x.com/dharmesh/status/2138711475761959379"
+ },
+ {
+  "date": "2027-01-01",
+  "competitor": "zoominfo",
+  "type": "pricing",
+  "summary": "After the Dec 31 Lavender email coach retirement date, lavender.ai still serves the same homepage; its next-step links lead to ZoomInfo's acquisition announcement. Six repeat pricing loads: 5 showed Starter/Pro/Enterprise, 1 showed Starter/Enterprise. Jobs (Dec 30 to Jan 1): ZoomInfo 71 (-3, +3); Gong 63 (one swap); others unchanged.",
+  "source": "https://lavender.ai/"
+ },
+ {
+  "date": "2027-01-01",
+  "competitor": "us",
+  "type": "site",
+  "summary": "Export connections (a566336) and Download your data (a1339364) content unchanged; both now show 'Last updated: 2 weeks ago'. a566336 still omits the Dec 20 CSV field-removal notice and a1339364 still uses future tense. No official Sales Navigator listing found in the checked ChatGPT, Claude, Copilot or Gemini directories.",
+  "source": "https://www.linkedin.com/help/sales-navigator/answer/a566336"
  }
 ]
